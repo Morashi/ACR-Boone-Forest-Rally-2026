@@ -9,7 +9,7 @@ Complete **6-track / 12-drive (Forward & Reverse)** recreation of the **2026 Boo
 - **In-Game Location:** `Boone Forest Rally` (`McKee, Kentucky, USA`, US flag)
 - **Courses:** 6 real Appalachian stages (`45.27 km` one-way / `90.54 km` total across 12 Forward & Reverse drives)
 - **Made with:** [ACR Map Generator](https://github.com/icq4ever/ACRMapGenerator) (`0.13.0`)
-- **Stage Design Licence:** [CC BY-SA 4.0](LICENSE.md)
+- **Stage Design Licence:** [CC BY-SA 4.0](LICENSE) ([Credits & Attributions](CREDITS.md))
 
 ---
 
@@ -87,7 +87,12 @@ boone_forest_2026.acrmg     # ACR Map Generator location & project manifest
 logo.png                    # Location menu emblem
 plate.png                   # Car door & hood rally plate artwork
 tile.png                    # Location selection card background
-LICENSE.md                  # CC BY-SA 4.0 licence & open-data attributions
+LICENSE                     # Full CC BY-SA 4.0 legal text
+CREDITS.md                  # Tool & open-data attributions summary
+CODE_OF_CONDUCT.md          # Contributor Covenant Code of Conduct
+CONTRIBUTING.md             # Bug reporting & contribution guidelines
+SECURITY.md                 # Release integrity & private security policy
+.github/                    # Issue & Pull Request templates
 ss1/                        # SS1 / SS4 — Mill Creek (5.00 km Gravel)
 ss2/                        # SS2 / SS5 — Turkey Foot (10.44 km Gravel)
 ss3/                        # SS3 / SS6 — S-Tree Tower (11.07 km Gravel)
@@ -112,10 +117,11 @@ ss11/                       # SS11 — Appalachian Overland (0.97 km Gravel Supe
 
 ---
 
-## Credits & Open Data Attribution
+## Credits, Community & Open Data Attribution
 
+- **Community & Governance:** See [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), and [SECURITY.md](SECURITY.md)
 - **Tool:** Made with [**ACR Map Generator**](https://github.com/icq4ever/ACRMapGenerator) — [Terms of Use](https://github.com/icq4ever/ACRMapGenerator/blob/main/TERMS.md)
-- **Stage Design Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- **Stage Design Licence:** [CC BY-SA 4.0](LICENSE) — see [CREDITS.md](CREDITS.md)
 - **Open Data:**
   - **KyFromAbove (Commonwealth of Kentucky):** Phase 2 15 cm orthoimagery and classified LiDAR point cloud (COPC) & 2 ft (0.61 m) LiDAR DEM (U.S. / Kentucky public domain) — <https://kyfromabove.ky.gov/>
   - **© OpenStreetMap contributors (ODbL 1.0):** Route alignment and road network — <https://www.openstreetmap.org/copyright>
