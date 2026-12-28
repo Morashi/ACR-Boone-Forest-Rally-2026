@@ -1,0 +1,16 @@
+# ACR Map Generator local open-data cache, derived GIS rasters/point clouds, and Stage IR exports
+_cache/
+.manifest.json
+*/.manifest.json
+*/build/
+*/stage_ir/
+build/
+stage_ir/
+
+# Temporary and OS files
+*.part
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+Desktop.ini

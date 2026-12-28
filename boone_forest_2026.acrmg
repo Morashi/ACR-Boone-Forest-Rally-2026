@@ -1,0 +1,21 @@
+# An ACR Map Generator project: one location (ACR DT_TracksLocations), the menu entry its stages are listed
+# under. Each folder <stage>/ with a <stage>.toml is one of its stages; logo.png and tile.png here are its
+# menu images (docs/menu-images.md).
+
+schema = "acrmg/project"
+version = 1
+app_version = "0.13.0"  # the app that saved the project last
+
+[location]
+id = "boone_forest_2026"  # lowercase id, e.g. "lozere"
+name = "Boone Forest Rally"  # menu name
+country = "US"  # ISO 3166-1 alpha-2
+weather = "Greece"  # warm summer mid-latitude weather (20-40 C, 0% snow, sun, clouds, rain, and valley mist)
+logo_style = "brown-gold"  # walnut brown and gold rally plate theme matching the official Boone barrel & tread emblem
+logo_frame = false  # official Boone Forest Rally arched plate logo.png fitted directly
+plate_border = false  # plate.png already carries the matching walnut-brown & gold double border
+plate_tag = false  # keep the door rally plate clean without an ACRMG corner tab over the border
+
+[project]
+description = "McKee, Kentucky, USA — 2026 Boone Forest Rally across Daniel Boone National Forest in Jackson, Lee, and Owsley Counties. Six Appalachian forest gravel, mixed-surface, and super-special courses."
+licence = "CC BY-SA 4.0"  # of the stage design: shown in each stage's CREDITS.md

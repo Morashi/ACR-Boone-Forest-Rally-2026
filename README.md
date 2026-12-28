@@ -1,0 +1,113 @@
+# 2026 Boone Forest Rally — McKee, Kentucky, USA (Assetto Corsa Rally)
+
+<p align="center">
+  <img src="plate.png" alt="THE BOONE Forest Rally Plate" width="540" />
+</p>
+
+Complete **6-track / 12-drive (Forward & Reverse)** recreation of the **2026 Boone Forest Rally** across **Daniel Boone National Forest** in Jackson, Lee, and Owsley Counties, Kentucky, USA, built for **Assetto Corsa Rally**.
+
+- **In-Game Location:** `Boone Forest Rally` (`McKee, Kentucky, USA`, US flag)
+- **Courses:** 6 real Appalachian stages (`45.27 km` one-way / `90.54 km` total across 12 Forward & Reverse drives)
+- **Made with:** [ACR Map Generator](https://github.com/icq4ever/ACRMapGenerator) (`0.13.0`)
+- **Stage Design Licence:** [CC BY-SA 4.0](LICENSE.md)
+
+---
+
+## Included Stages (Forward & Reverse Variants)
+
+| Rally Stage | Track & Variants | Length | Surface | Elevation | Signature Real-World Features |
+|---|---|---:|---|---:|---|
+| **SS1 / SS4** | **Mill Creek** (+ Reverse) | 5.00 km | Gravel | 313–421 m | Fast, technical +108 m gravel climb up USFS 448 (Mill Creek Road) in Jackson County with stone hollow culverts (Reverse runs downhill) |
+| **SS2 / SS5** | **Turkey Foot** (+ Reverse) | 10.44 km | Gravel | 265–413 m | FR 345 & FR 3044 forest gravel across Jackson & Lee Counties featuring the **War Fork** & **Big Buck Lick** 3D concrete creek bridges (`OverBridge`) and the **Elsam Fork** low-water creek ford (`WaterSplash`) |
+| **SS3 / SS6** | **S-Tree Tower** (+ Reverse) | 11.07 km | Gravel | 384–445 m | Classic Daniel Boone National Forest ridge-and-hollow gravel from S-Tree Campground past S-Tree Fire Tower toward McKee with creek culverts & rural homestead fencing |
+| **SS7 / SS9** | **Hale Ridge** (+ Reverse) | 12.39 km | Mixed (70% Gravel / 30% Tarmac) | 203–376 m | Longest stage of the rally in Lee County, combining fast Appalachian county tarmac, fenced Kentucky pastures & homesteads, and concrete bridges over **Coperas Cave Branch** & **Sturgeon Creek** (`OverBridge`) |
+| **SS8 / SS10** | **White Ash** (+ Reverse) | 5.40 km | Gravel | 195–243 m | Flowing Lee County mountain gravel along White Ash Road & Belle Point Road with stone/concrete creek culverts, farm fences, drainage ditches & tight hairpins |
+| **SS11** | **Appalachian Overland** (+ Reverse) | 0.97 km | Gravel | 252–265 m | Spectator Super Special finale at the Appalachian Overland Triangle in Booneville, Owsley County framed by split-rail wooden arena fencing (+ bonus Reverse variant) |
+
+### Stage Preview Gallery
+
+| SS1 / SS4 — Mill Creek | SS2 / SS5 — Turkey Foot | SS3 / SS6 — S-Tree Tower |
+|---|---|---|
+| ![SS1 Mill Creek](ss1/ss1.art.png) | ![SS2 Turkey Foot](ss2/ss2.art.png) | ![SS3 S-Tree Tower](ss3/ss3.art.png) |
+
+| SS7 / SS9 — Hale Ridge | SS8 / SS10 — White Ash | SS11 — Appalachian Overland |
+|---|---|---|
+| ![SS7 Hale Ridge](ss7/ss7.art.png) | ![SS8 White Ash](ss8/ss8.art.png) | ![SS11 Appalachian Overland](ss11/ss11.art.png) |
+
+---
+
+## Drag-and-Drop Installation (Prebuilt Mod)
+
+Because GitHub limits individual release files to 2 GiB and the complete 6-stage UE 5.6 mod totals **3.52 GiB**, the prebuilt playable package on [**GitHub Releases (`v1.0.0`)**](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest) is provided as **three standard `.zip` archives** (no 7-Zip or split-archive tool needed — built-in Windows Explorer works directly):
+
+1. Download all three `.zip` parts from the [**latest Release**](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest):
+   - `Boone_Forest_Rally_2026_Part1_of_3.zip` *(Menu Registry + SS1/SS4 Mill Creek + SS2/SS5 Turkey Foot)*
+   - `Boone_Forest_Rally_2026_Part2_of_3.zip` *(SS3/SS6 S-Tree Tower + SS7/SS9 Hale Ridge)*
+   - `Boone_Forest_Rally_2026_Part3_of_3.zip` *(SS8/SS10 White Ash + SS11 Appalachian Overland)*
+2. Close **Assetto Corsa Rally** if it is running.
+3. Open your Assetto Corsa Rally `Paks` directory (default Steam path):
+   ```text
+   C:\Program Files (x86)\Steam\steamapps\common\Assetto Corsa Rally\acr\Content\Paks
+   ```
+4. Create a `~mods` folder inside `Paks` if you do not already have one, and extract the **`Boone Forest Rally`** folder from **all three `.zip` files** into `~mods` so all 28 files sit together inside one folder:
+   ```text
+   ...\Assetto Corsa Rally\acr\Content\Paks\~mods\Boone Forest Rally\
+   ```
+   *(Do **not** leave the `.zip` archives themselves inside `Paks` or `~mods`, and do **not** keep duplicate copies of `zz_acrmg_*` files in multiple `~mods` subfolders.)*
+5. Launch **Assetto Corsa Rally** and select **Boone Forest Rally** (`McKee, Kentucky, USA`) from the Rally / Stage Selection menu.
+
+### Compatibility With Other Mods & Uninstallation
+
+- **Car, livery, physics, and audio mods** work alongside this folder with no extra steps.
+- **Other binary stage mods:** In Assetto Corsa Rally, stage mods share global menu DataTables (`DT_Tracks`, `DT_Levels`, `DT_TracksVariants`, etc.). `zz_acrmg_registry_P` in this release is built on **vanilla Assetto Corsa Rally** tables so it works out of the box on any clean game install. If you also have other custom binary stage mods installed in `Paks` or `~mods`, use a binary pak stage-table merger (such as **ACR Stage Manager**) so all installed stage mods' menu rows appear together.
+- **Note for ACR Map Generator authors:** Do not use ACR Map Generator's `Install` / `Uninstall` button to merge prebuilt binary downloads — ACR Map Generator manages `zz_acrmg_*` containers recursively across `~mods` and will replace or remove prebuilt `zz_acrmg_*` files unless backed up.
+- **Uninstallation:** Delete `...\Assetto Corsa Rally\acr\Content\Paks\~mods\Boone Forest Rally\`. Zero base game files are modified.
+
+---
+
+## Key Features & Engineering Highlights
+
+- **2 ft KyFromAbove QL1 LiDAR & 15 cm Orthoimagery:** Road crowns, cambers, drainage ditches, rockfaces, 60k–155k LiDAR-derived Appalachian forest trees per stage, and 15 cm Phase 2 aerial ground bakes come directly from Kentucky's open LiDAR & orthoimagery program.
+- **Real-World Bridges, Culverts, Creek Fords & Rural Fences:**
+  - 4 ortho-verified 3D concrete creek bridges (`OverBridge`) and 11 stone/concrete hollow culverts with flowing water channels and creek-bank boulders underneath.
+  - Playable low-water creek ford (`WaterSplash`) across Elsam Fork on Turkey Foot (`SS2/SS5`).
+  - 70 authentic rural Kentucky pasture, homestead, campground, and Super Special arena fence runs (`4,978 m` of split-log `wooden_fence`, livestock `barbed_net`, and wooden-post `barbed_wire`) — with zero artificial highway guardrails in the national forest.
+- **Crisp, Non-Overspeaking WRC Co-Driver Pacenotes:**
+  - All 12 Forward and Reverse drives feature concise WRC cadence (`<= 6` spoken tokens per compiled utterance including trailing `DistNN` calls, `0` geometry mismatches across 652 corners).
+  - Fast/medium setup corners exiting `<= 22 m` before tight braking corners automatically link forward (`Into` / `And`), and tight-corner triggers advance into straight braking zones so hairpins, squares, and Grade 1/2 corners are never called late.
+- **Normalized Kentucky Summer Afternoon Sky & Branding:**
+  - Balanced shadow/fog skylight tuning removing blue shadow tint, paired with custom **THE BOONE Forest Rally** menu emblem (`logo.png`), car door rally plates (`plate.png`), and track-derived stage selection photography (`ss*/ss*.art.png`).
+
+---
+
+## Repository Layout (ACR Map Generator Project Source)
+
+```text
+boone_forest_2026.acrmg     # ACR Map Generator location & project manifest
+logo.png                    # Location menu emblem
+plate.png                   # Car door & hood rally plate artwork
+tile.png                    # Location selection card background
+LICENSE.md                  # CC BY-SA 4.0 licence & open-data attributions
+ss1/                        # SS1 / SS4 — Mill Creek (5.00 km Gravel)
+ss2/                        # SS2 / SS5 — Turkey Foot (10.44 km Gravel)
+ss3/                        # SS3 / SS6 — S-Tree Tower (11.07 km Gravel)
+ss7/                        # SS7 / SS9 — Hale Ridge (12.39 km Mixed Gravel/Tarmac)
+ss8/                        # SS8 / SS10 — White Ash (5.40 km Gravel)
+ss11/                       # SS11 — Appalachian Overland (0.97 km Gravel Super Special)
+  ├── <stage>.toml          # Stage configuration, timing, surfaces, bridges, fords & roadside runs
+  ├── <stage>.route.geojson # Route trace & timing placemarks
+  ├── <stage>.art.png       # Stage menu preview image
+  └── CREDITS.md            # Per-stage attribution & sharing notice
+```
+
+*(Derived GIS caches `_cache/`, `*/build/`, and `*/stage_ir/` are excluded via `.gitignore`.)*
+
+---
+
+## Credits & Open Data Attribution
+
+- **Tool:** Made with [**ACR Map Generator**](https://github.com/icq4ever/ACRMapGenerator) — [Terms of Use](https://github.com/icq4ever/ACRMapGenerator/blob/main/TERMS.md)
+- **Stage Design Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- **Open Data:**
+  - **KyFromAbove (Commonwealth of Kentucky):** Phase 2 15 cm orthoimagery and classified LiDAR point cloud (COPC) & 2 ft (0.61 m) LiDAR DEM (U.S. / Kentucky public domain) — <https://kyfromabove.ky.gov/>
+  - **© OpenStreetMap contributors (ODbL 1.0):** Route alignment and road network — <https://www.openstreetmap.org/copyright>
