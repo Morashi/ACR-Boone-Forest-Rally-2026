@@ -31,7 +31,7 @@ This recreation aims for **real-world geographic accuracy** across Daniel Boone 
    - Never commit derived local GIS caches or binary containers (`_cache/`, `.manifest.json`, `*/build/`, `*/stage_ir/`, or `.pak/.ucas/.utoc` files).
    - Never commit machine-specific local filesystem paths, credentials, or personal private data.
 2. **Builder Extensions Note:**
-   - As documented in [README.md](README.md#opening--rebuilding--from-project-source), `ss*/ss*.toml` uses strict Pydantic fields (`[[route.bridges]]`, `[[route.fords]]`, `[export.stage_ir]` `verge_m` / `corner_cut_m`) and `KyFromAbove` Kentucky COPC LiDAR / 2 ft DEM / 15 cm orthoimagery providers built on [ACR Map Generator](https://github.com/icq4ever/ACRMapGenerator) `0.13.0`.
+   - As documented in [README.md](README.md#opening--rebuilding-from-project-source), `ss*/ss*.toml` uses strict Pydantic fields (`[[route.bridges]]`, `[[route.fords]]`, `[export.stage_ir]` `verge_m` / `corner_cut_m`) and `KyFromAbove` Kentucky COPC LiDAR / 2 ft DEM / 15 cm orthoimagery providers built on [ACR Map Generator](https://github.com/icq4ever/ACRMapGenerator) `0.13.0`.
 3. **Licensing & Attribution Compliance:**
    - By submitting a contribution, you agree that your stage design / configuration changes are licensed under **[CC BY-SA 4.0](LICENSE)**.
    - Every contribution must preserve the required **ACR Map Generator** ([TERMS.md](https://github.com/icq4ever/ACRMapGenerator/blob/main/TERMS.md)), **KyFromAbove** (Commonwealth of Kentucky public domain), and **© OpenStreetMap contributors (ODbL 1.0)** credits in `README.md`, [CREDITS.md](CREDITS.md), and `ss*/CREDITS.md`.

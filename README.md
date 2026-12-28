@@ -92,6 +92,7 @@ CREDITS.md                  # Tool & open-data attributions summary
 CODE_OF_CONDUCT.md          # Contributor Covenant Code of Conduct
 CONTRIBUTING.md             # Bug reporting & contribution guidelines
 SECURITY.md                 # Release integrity & private security policy
+ACCESSIBILITY.md            # Accessibility statement & barrier reporting
 .github/                    # Issue & Pull Request templates
 ss1/                        # SS1 / SS4 — Mill Creek (5.00 km Gravel)
 ss2/                        # SS2 / SS5 — Turkey Foot (10.44 km Gravel)
@@ -119,7 +120,7 @@ ss11/                       # SS11 — Appalachian Overland (0.97 km Gravel Supe
 
 ## Credits, Community & Open Data Attribution
 
-- **Community & Governance:** See [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), and [SECURITY.md](SECURITY.md)
+- **Community & Governance:** See [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), [SECURITY.md](SECURITY.md), and [ACCESSIBILITY.md](ACCESSIBILITY.md)
 - **Tool:** Made with [**ACR Map Generator**](https://github.com/icq4ever/ACRMapGenerator) — [Terms of Use](https://github.com/icq4ever/ACRMapGenerator/blob/main/TERMS.md)
 - **Stage Design Licence:** [CC BY-SA 4.0](LICENSE) — see [CREDITS.md](CREDITS.md)
 - **Open Data:**
