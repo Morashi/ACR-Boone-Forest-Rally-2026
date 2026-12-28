@@ -100,7 +100,15 @@ ss11/                       # SS11 — Appalachian Overland (0.97 km Gravel Supe
   └── CREDITS.md            # Per-stage attribution & sharing notice
 ```
 
-*(Derived GIS caches `_cache/`, `*/build/`, and `*/stage_ir/` are excluded via `.gitignore`.)*
+*(Derived GIS caches `_cache/`, `.manifest.json`, `*/build/`, and `*/stage_ir/` are excluded via `.gitignore`.)*
+
+### Opening & Rebuilding From Project Source
+
+- **Players:** No build tools are needed — download and extract the three prebuilt `v1.0.0` release `.zip` archives from [GitHub Releases](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest) directly into `~mods` as described above.
+- **Stage Builders:** This project was built on [**ACR Map Generator**](https://github.com/icq4ever/ACRMapGenerator) `0.13.0` with custom Kentucky/Appalachian builder extensions enabled:
+  - **Custom Open-Data Providers:** `KyFromAbove` Kentucky classified LiDAR point cloud (`COPC`), 2 ft (`0.61 m`) LiDAR DEM, and Phase 2 `15 cm` orthoimagery (`country = "US"` / Kentucky).
+  - **Extended Strict TOML Schema Keys (`ss*/ss*.toml`):** `[[route.bridges]]` (3D concrete/stone/timber bridges & creek culverts), `[[route.fords]]` (3D low-water creek fords & bank boulders), and `[export.stage_ir]` `verge_m` / `corner_cut_m` (calibrated track-limit corridors).
+  - Because stock upstream `ACR Map Generator 0.13.0` uses strict Pydantic validation (`extra="forbid"`), opening these `.toml` files in an unmodified stock `0.13.0` build requires either a generator build supporting those extensions or removing those extended TOML blocks first.
 
 ---
 
