@@ -1,5 +1,24 @@
 # Changelog — 2026 Boone Forest Rally (Assetto Corsa Rally)
 
+## `v1.3.0` — LiDAR Road-Bed & Culvert Elevation Pass, Complete WRC Wide-to-Tight & Dual-Voice Pacenotes, and Authentic ARA Stage Setups (2026-12-29)
+
+### Highlights
+
+1. **LiDAR Inner Road-Bed Elevation Tracking, Culvert V-Notch Bridging & Huber Crossfall Calibration Across All 6 Stages (`12` Drives):**
+   - Upgraded road profile extraction (`process/centreline.py`) with inner `±2.0 m` planar carriageway tracking (`_road_bed_profile`), two-pass symmetric and asymmetric bare-earth hydro-breached culvert/ravine V-notch bridging (`_bridge_profile` + rim-walking `_apply_structures` with `2.8 m` Gaussian abutment fillets), localized DEM boulder/canopy despiking (`_despike_profile` protecting `±26 m` around surveyed jumps and `jump_measure` crests), and Huber-weighted inner carriageway crossfall (`MAX_CROSSFALL = 6.5%`, `cf_p95` `3.9%–6.5%`).
+   - Verified **`0` off-bench stretches** and **`0` culvert V-kinks (`> 0.80 m`)** across all 6 stages while preserving natural Kentucky mountain climbs, cambers, and jump launches.
+
+2. **Upgraded WRC Co-Driver Pacenotes (Sweeper Coverage, Wide-Into-Tight Linking & `100%` `DT_EN0` + `DT_EN1` Dual-Voice Parity):**
+   - Expanded medium-bend and fast-sweeper detection (`WRC_GENTLE_RADIUS = 520 m` with counter-steer micro-wiggle suppression, leaving **`0` silent `> 240 m` curvy stretches**), refined multi-apex compound corner splitting (`_split_compound_run`), and generalized wide-into-tight forward linking (`<= 28 m` inter-corner gap into any strictly tighter `<= Grade 4` corner) so faster setup bends never mask tighter corners in a sequence.
+   - Normalized every compiled Stage IR and UE 5.6 `DT_Pacenote*` DataTable across both vanilla English co-driver voice banks (`DT_EN0` and `DT_EN1`), eliminating `100%` of `DT_EN1`-missing tokens (`Dist130`, `Dist170`, `AtJunction -> Junction`, `OverCrest -> Crest`, `OverJump -> Jump`, `OverBump / Bump -> OverBumps / Bumps`, `WaterSplash -> ThroughWater`) so zero co-driver calls drop out silently under either voice.
+   - Verified **`0` pacenote geometry mismatches** and **`0` fallback-placed corners** across **`672` compiled corner calls** (`1,129` rows across all `12` Forward & Reverse drives, `<= 6` spoken tokens per utterance).
+
+3. **Authentic ARA Stage Setups, Branded Crowd Barriers, Safety Snow-Fencing & Animated Spectators:**
+   - Added `12` `race_timer` (`SM_RaceTimer`) digital start-line countdown clocks (`1` Forward + `1` Reverse per stage angled directly toward staged crews), `12` Stop-control `marshal_desk` + `fire_extinguisher` stations under `canopy_tent`s, track-parallel `sponsor_banner`s & `portable_light` tripod/tower floodlights at Start controls and Spectator Points, branded/reflective `crowd_barrier` covers (`subaru`, `acr`, `toyota`, `yellow`, `red`), orange `safety_net` spectator mesh fencing across all forest stages, and 2-slot `AnimLOD0` animated crowd props (`flag`, `flagpole`, `chair`, `umbrella`).
+   - Verified `0` `dropped_on_road_total`, `0` `checks.failures`, and `0` pacenote mismatches across all `12` drives, both standalone against vanilla ACR (`92% Gravel / 8% Tarmac`) and co-mounted alongside **2026 Southern Ohio Forest Rally `v1.3.0`** and **Poland - Gmina Mragowo**.
+
+---
+
 ## `v1.2.0` — White Ash CSX Railroad Tunnel, Square Left & Straight-On Creek, Detailed Civic Buildings & NLCD Land Cover (2026-12-29)
 
 ### Highlights

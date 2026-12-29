@@ -7,7 +7,7 @@
 Complete **6-track / 12-drive (Forward & Reverse)** recreation of the **2026 Boone Forest Rally** across **Daniel Boone National Forest** in Jackson, Lee, and Owsley Counties, Kentucky, USA, built for **Assetto Corsa Rally**.
 
 - **In-Game Location:** `Boone Forest Rally` (`McKee, Kentucky, USA`, US flag, `92% Gravel / 8% Tarmac`)
-- **Latest Release:** [`v1.2.0`](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/tag/v1.2.0) ([Changelog & Patch Notes](CHANGELOG.md))
+- **Latest Release:** [`v1.3.0`](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/tag/v1.3.0) ([Changelog & Patch Notes](CHANGELOG.md))
 - **Courses:** 6 real Appalachian stages (`45.27 km` one-way / `90.54 km` total across 12 Forward & Reverse drives)
 - **Made with:** [ACR Map Generator](https://github.com/icq4ever/ACRMapGenerator) (`0.13.0`)
 - **Stage Design Licence:** [CC BY-SA 4.0](LICENSE) ([Credits & Attributions](CREDITS.md))
@@ -39,7 +39,7 @@ Complete **6-track / 12-drive (Forward & Reverse)** recreation of the **2026 Boo
 
 ## Drag-and-Drop Installation (Prebuilt Mod)
 
-Because GitHub limits individual release files to 2 GiB and the complete 6-stage UE 5.6 mod totals **~3.5 GiB**, the prebuilt playable package on [**GitHub Releases (`v1.2.0`)**](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest) is provided as **three standard `.zip` archives** (no 7-Zip or split-archive tool needed — built-in Windows Explorer works directly):
+Because GitHub limits individual release files to 2 GiB and the complete 6-stage UE 5.6 mod totals **~3.6 GiB**, the prebuilt playable package on [**GitHub Releases (`v1.3.0`)**](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest) is provided as **three standard `.zip` archives** (no 7-Zip or split-archive tool needed — built-in Windows Explorer works directly):
 
 1. Download all three `.zip` parts from the [**latest Release**](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest):
    - `Boone_Forest_Rally_2026_Part1_of_3.zip` *(Menu Registry + SS1/SS4 Mill Creek + SS2/SS5 Turkey Foot)*
@@ -75,9 +75,12 @@ Because GitHub limits individual release files to 2 GiB and the complete 6-stage
   - Playable low-water creek ford (`WaterSplash`) across Elsam Fork on Turkey Foot (`SS2/SS5`).
   - 70 authentic rural Kentucky pasture, homestead, campground, and Super Special arena fence runs (`4,978 m` of split-log `wooden_fence`, livestock `barbed_net`, and wooden-post `barbed_wire`) — with zero artificial highway guardrails in the national forest.
   - Zero plain concrete-block buildings (`0` `acrmg_building` boxes and `0` shape-proxy blocks across all 6 stages) and USGS / MRLC **NLCD 2021** `[native_ground] land_cover = true` across every stage.
-- **Crisp, Non-Overspeaking WRC Co-Driver Pacenotes:**
-  - All 12 Forward and Reverse drives feature concise WRC cadence (`<= 6` spoken tokens per compiled utterance including trailing `DistNN` calls, `0` geometry mismatches across `655` corners).
-  - Fast/medium setup corners exiting `<= 22 m` before tight braking corners automatically link forward (`Into` / `And`), and tight-corner triggers advance into straight braking zones so hairpins, squares, and Grade 1/2 corners are never called late.
+- **Crisp, Non-Overspeaking WRC Co-Driver Pacenotes (`100%` `DT_EN0` + `DT_EN1` Dual-Voice Parity):**
+  - All 12 Forward and Reverse drives feature complete sweeper/medium-bend coverage (`0` silent `> 240 m` curvy stretches), concise WRC cadence (`<= 6` spoken tokens per compiled utterance including trailing `DistNN` calls), `100%` `DT_EN0` + `DT_EN1` dual-voice audio parity (`0` silent missing-token dropouts), and `0` geometry mismatches across `672` compiled corner calls (`1,129` rows).
+  - Wide/medium setup corners exiting `<= 28 m` before any strictly tighter `<= Grade 4` corner automatically link forward (`Into` / `And`), and tight-corner triggers advance into straight braking zones so hairpins, squares, and tightening sequences are never missed or called late.
+- **LiDAR Inner Road-Bed Tracking, Culvert V-Notch Bridging & Authentic ARA Stage Setups (`v1.3.0`):**
+  - Inner `±2.0 m` carriageway profile tracking, symmetric & asymmetric bare-earth culvert/ravine V-notch bridging (`0` culvert V-kinks `> 0.80 m`, `0` off-bench segments), jump-preserving DEM despiking, and Huber-capped `<= 6.5%` crossfall eliminate artificial LiDAR bumps while preserving real cambers and crests.
+  - Authentic ARA stage furniture across all 12 drives: digital `race_timer` start-line countdown clocks, Stop-control `marshal_desk` + `fire_extinguisher` stations under `canopy_tent`s, track-parallel `sponsor_banner`s & `portable_light` floodlight towers, branded/reflective `crowd_barrier` covers (`Subaru`, `ACR`, `Toyota`, `yellow`, `red`), orange `safety_net` spectator fencing, and animated flag/chair/umbrella spectators.
 - **True-to-Life Kentucky Road & Terrain Palettes (`v1.1.0`):**
   - Photo-matched crushed Kentucky limestone (`elatia` on `SS2/SS5 Turkey Foot`, `SS3/SS6 S-Tree Tower`, and `SS7/SS9 Hale Ridge` ridgetop), shaded mountain-hollow stony soil (`dirt_stony` on `SS1/SS4 Mill Creek`, `SS8/SS10 White Ash`, and `SS7/SS9` Brushy Mtn hollow), graded overland pasture earth-gravel (`dirt` on `SS11 Appalachian Overland`), and Lee County tarmac/chip-seal (`alsace` & `greece` on `SS7/SS9`).
   - Regional `[native_ground]` Appalachian soil, warm sandstone/limestone outcrops, lush hollow grass, pebble verges, and `92% Gravel / 8% Tarmac` menu surface split.
@@ -97,7 +100,7 @@ logo.png                    # Location menu emblem
 plate.png                   # Car door & hood rally plate artwork
 tile.png                    # Location selection card background
 LICENSE                     # Full CC BY-SA 4.0 legal text
-CHANGELOG.md                # Release history & v1.2.0 patch notes
+CHANGELOG.md                # Release history & v1.3.0 patch notes
 CREDITS.md                  # Tool & open-data attributions summary
 CODE_OF_CONDUCT.md          # Contributor Covenant Code of Conduct
 CONTRIBUTING.md             # Bug reporting & contribution guidelines
@@ -120,7 +123,7 @@ ss11/                       # SS11 — Appalachian Overland (0.97 km Gravel Supe
 
 ### Opening & Rebuilding From Project Source
 
-- **Players:** No build tools are needed — download and extract the three prebuilt `v1.2.0` release `.zip` archives from [GitHub Releases](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest) directly into `~mods` as described above.
+- **Players:** No build tools are needed — download and extract the three prebuilt `v1.3.0` release `.zip` archives from [GitHub Releases](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest) directly into `~mods` as described above.
 - **Stage Builders:** This project was built on [**ACR Map Generator**](https://github.com/icq4ever/ACRMapGenerator) `0.13.0` with custom Kentucky/Appalachian builder extensions enabled:
   - **Custom Open-Data Providers:** `KyFromAbove` Kentucky classified LiDAR point cloud (`COPC`), 2 ft (`0.61 m`) LiDAR DEM, and Phase 2 `15 cm` orthoimagery (`country = "US"` / Kentucky).
   - **Extended Strict TOML Schema Keys (`ss*/ss*.toml`):** `[[route.bridges]]` (3D concrete/stone/timber bridges & creek culverts), `[[route.fords]]` (3D low-water creek fords & bank boulders), `[rally] objects` `camping_tent` & `picnic_chair` CrowdProps, and `[export.stage_ir]` `verge_m` / `corner_cut_m` (calibrated track-limit corridors).
