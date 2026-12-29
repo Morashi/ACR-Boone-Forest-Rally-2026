@@ -29,6 +29,9 @@ Terrain elevation, road surfaces, forest canopy, ground colour, and road alignme
   - *KyFromAbove Phase 2 Orthoimagery (Kentucky, 15 cm)*: ground colour and orthoimagery verification.
   - *KyFromAbove Aerial Photography & Elevation Data Program — Classified LiDAR Point Cloud (COPC) & 2 ft (0.61 m) LiDAR DEM*: bare-earth road and terrain mesh, forest canopy trees, road width/camber, and distant terrain vista.
   - Source & terms: <https://kyfromabove.ky.gov/>
+- **USGS / Multi-Resolution Land Characteristics (MRLC) Consortium (U.S. Federal Public Domain)**
+  - *National Land Cover Database (`NLCD 2021 Land Cover L48`)*: regional forest, pasture, crop, yard, and wetland native ground land-cover classification.
+  - Source & terms: <https://www.mrlc.gov/>
 - **© OpenStreetMap contributors (ODbL 1.0)**
   - *OpenStreetMap roads (Overpass API)*: route alignment, surface network, bridges, creek crossings, and intersecting forest/county roads.
   - Licence: Open Data Commons Open Database License (ODbL) v1.0 — <https://www.openstreetmap.org/copyright>

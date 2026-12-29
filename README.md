@@ -7,7 +7,7 @@
 Complete **6-track / 12-drive (Forward & Reverse)** recreation of the **2026 Boone Forest Rally** across **Daniel Boone National Forest** in Jackson, Lee, and Owsley Counties, Kentucky, USA, built for **Assetto Corsa Rally**.
 
 - **In-Game Location:** `Boone Forest Rally` (`McKee, Kentucky, USA`, US flag, `92% Gravel / 8% Tarmac`)
-- **Latest Release:** [`v1.1.0`](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/tag/v1.1.0) ([Changelog & Patch Notes](CHANGELOG.md))
+- **Latest Release:** [`v1.2.0`](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/tag/v1.2.0) ([Changelog & Patch Notes](CHANGELOG.md))
 - **Courses:** 6 real Appalachian stages (`45.27 km` one-way / `90.54 km` total across 12 Forward & Reverse drives)
 - **Made with:** [ACR Map Generator](https://github.com/icq4ever/ACRMapGenerator) (`0.13.0`)
 - **Stage Design Licence:** [CC BY-SA 4.0](LICENSE) ([Credits & Attributions](CREDITS.md))
@@ -20,9 +20,9 @@ Complete **6-track / 12-drive (Forward & Reverse)** recreation of the **2026 Boo
 |---|---|---:|---|---:|---|
 | **SS1 / SS4** | **Mill Creek** (+ Reverse) | 5.00 km | Gravel | 313–421 m | Fast, technical +108 m gravel climb up USFS 448 (Mill Creek Road) in Jackson County with stone hollow culverts (Reverse runs downhill) |
 | **SS2 / SS5** | **Turkey Foot** (+ Reverse) | 10.44 km | Gravel | 265–413 m | FR 345 & FR 3044 forest gravel across Jackson & Lee Counties featuring the **War Fork** & **Big Buck Lick** 3D concrete creek bridges (`OverBridge`) and the **Elsam Fork** low-water creek ford (`WaterSplash`) |
-| **SS3 / SS6** | **S-Tree Tower** (+ Reverse) | 11.07 km | Gravel | 384–445 m | Classic Daniel Boone National Forest ridge-and-hollow gravel from S-Tree Campground past S-Tree Fire Tower toward McKee with creek culverts & rural homestead fencing |
+| **SS3 / SS6** | **S-Tree Tower** (+ Reverse) | 11.07 km | Gravel | 384–445 m | Classic Daniel Boone National Forest ridge-and-hollow gravel from S-Tree Campground past S-Tree Fire Tower & the finish-approach farm pond toward McKee with creek culverts & rural homestead fencing |
 | **SS7 / SS9** | **Hale Ridge** (+ Reverse) | 12.39 km | Mixed (70% Gravel / 30% Tarmac) | 203–376 m | Longest stage of the rally in Lee County, combining fast Appalachian county tarmac, fenced Kentucky pastures & homesteads, and concrete bridges over **Coperas Cave Branch** & **Sturgeon Creek** (`OverBridge`) |
-| **SS8 / SS10** | **White Ash** (+ Reverse) | 5.40 km | Gravel | 195–243 m | Flowing Lee County mountain gravel along White Ash Road & Belle Point Road with stone/concrete creek culverts, farm fences, drainage ditches & tight hairpins |
+| **SS8 / SS10** | **White Ash** (+ Reverse) | 5.40 km | Gravel | 195–243 m | Flowing Lee County mountain gravel diving through the tight single-lane stone **CSX `EK Subdivision` railroad tunnel** (`ThroughTunnel`, 3D overhead train track) into a **Square Left** onto Belle Point Road with **Contrary Creek** carrying straight on to the **Kentucky River** |
 | **SS11** | **Appalachian Overland** (+ Reverse) | 0.97 km | Gravel | 252–265 m | Spectator Super Special finale at the Appalachian Overland Triangle in Booneville, Owsley County framed by split-rail wooden arena fencing (+ bonus Reverse variant) |
 
 ### Stage Preview Gallery
@@ -39,7 +39,7 @@ Complete **6-track / 12-drive (Forward & Reverse)** recreation of the **2026 Boo
 
 ## Drag-and-Drop Installation (Prebuilt Mod)
 
-Because GitHub limits individual release files to 2 GiB and the complete 6-stage UE 5.6 mod totals **3.48 GiB**, the prebuilt playable package on [**GitHub Releases (`v1.1.0`)**](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest) is provided as **three standard `.zip` archives** (no 7-Zip or split-archive tool needed — built-in Windows Explorer works directly):
+Because GitHub limits individual release files to 2 GiB and the complete 6-stage UE 5.6 mod totals **~3.5 GiB**, the prebuilt playable package on [**GitHub Releases (`v1.2.0`)**](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest) is provided as **three standard `.zip` archives** (no 7-Zip or split-archive tool needed — built-in Windows Explorer works directly):
 
 1. Download all three `.zip` parts from the [**latest Release**](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest):
    - `Boone_Forest_Rally_2026_Part1_of_3.zip` *(Menu Registry + SS1/SS4 Mill Creek + SS2/SS5 Turkey Foot)*
@@ -69,12 +69,14 @@ Because GitHub limits individual release files to 2 GiB and the complete 6-stage
 ## Key Features & Engineering Highlights
 
 - **2 ft KyFromAbove QL1 LiDAR & 15 cm Orthoimagery:** Road crowns, cambers, drainage ditches, rockfaces, 60k–155k LiDAR-derived Appalachian forest trees per stage, and 15 cm Phase 2 aerial ground bakes come directly from Kentucky's open LiDAR & orthoimagery program.
-- **Real-World Bridges, Culverts, Creek Fords & Rural Fences:**
-  - 4 ortho-verified 3D concrete creek bridges (`OverBridge`) and 11 stone/concrete hollow culverts with flowing water channels and creek-bank boulders underneath.
+- **Real-World Bridges, Culverts, CSX Railroad Tunnel, Creek Fords & Rural Fences:**
+  - Signature single-lane stone **CSX `EK Subdivision` railroad underpass tunnel** (`3.8 m` width, `22.5 m` bore, `ThroughTunnel`) on `SS8 / SS10 White Ash` with a **3D overhead train track** (stone ballast, timber crossties, twin `1.435 m` steel rails), **Square Left** T-junction onto Belle Point Road, and **Contrary Creek** flowing straight on from the tunnel exit to the **Kentucky River**.
+  - 4 ortho-verified 3D concrete creek bridges (`OverBridge`), 11 stone/concrete hollow culverts with flowing water channels and creek-bank boulders underneath, and the finish-approach farm pond (`M_Water`) on `SS3 / SS6 S-Tree Tower`.
   - Playable low-water creek ford (`WaterSplash`) across Elsam Fork on Turkey Foot (`SS2/SS5`).
   - 70 authentic rural Kentucky pasture, homestead, campground, and Super Special arena fence runs (`4,978 m` of split-log `wooden_fence`, livestock `barbed_net`, and wooden-post `barbed_wire`) — with zero artificial highway guardrails in the national forest.
+  - Zero plain concrete-block buildings (`0` `acrmg_building` boxes and `0` shape-proxy blocks across all 6 stages) and USGS / MRLC **NLCD 2021** `[native_ground] land_cover = true` across every stage.
 - **Crisp, Non-Overspeaking WRC Co-Driver Pacenotes:**
-  - All 12 Forward and Reverse drives feature concise WRC cadence (`<= 6` spoken tokens per compiled utterance including trailing `DistNN` calls, `0` geometry mismatches across 652 corners).
+  - All 12 Forward and Reverse drives feature concise WRC cadence (`<= 6` spoken tokens per compiled utterance including trailing `DistNN` calls, `0` geometry mismatches across `655` corners).
   - Fast/medium setup corners exiting `<= 22 m` before tight braking corners automatically link forward (`Into` / `And`), and tight-corner triggers advance into straight braking zones so hairpins, squares, and Grade 1/2 corners are never called late.
 - **True-to-Life Kentucky Road & Terrain Palettes (`v1.1.0`):**
   - Photo-matched crushed Kentucky limestone (`elatia` on `SS2/SS5 Turkey Foot`, `SS3/SS6 S-Tree Tower`, and `SS7/SS9 Hale Ridge` ridgetop), shaded mountain-hollow stony soil (`dirt_stony` on `SS1/SS4 Mill Creek`, `SS8/SS10 White Ash`, and `SS7/SS9` Brushy Mtn hollow), graded overland pasture earth-gravel (`dirt` on `SS11 Appalachian Overland`), and Lee County tarmac/chip-seal (`alsace` & `greece` on `SS7/SS9`).
@@ -95,7 +97,7 @@ logo.png                    # Location menu emblem
 plate.png                   # Car door & hood rally plate artwork
 tile.png                    # Location selection card background
 LICENSE                     # Full CC BY-SA 4.0 legal text
-CHANGELOG.md                # Release history & v1.1.0 patch notes
+CHANGELOG.md                # Release history & v1.2.0 patch notes
 CREDITS.md                  # Tool & open-data attributions summary
 CODE_OF_CONDUCT.md          # Contributor Covenant Code of Conduct
 CONTRIBUTING.md             # Bug reporting & contribution guidelines
@@ -118,7 +120,7 @@ ss11/                       # SS11 — Appalachian Overland (0.97 km Gravel Supe
 
 ### Opening & Rebuilding From Project Source
 
-- **Players:** No build tools are needed — download and extract the three prebuilt `v1.1.0` release `.zip` archives from [GitHub Releases](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest) directly into `~mods` as described above.
+- **Players:** No build tools are needed — download and extract the three prebuilt `v1.2.0` release `.zip` archives from [GitHub Releases](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest) directly into `~mods` as described above.
 - **Stage Builders:** This project was built on [**ACR Map Generator**](https://github.com/icq4ever/ACRMapGenerator) `0.13.0` with custom Kentucky/Appalachian builder extensions enabled:
   - **Custom Open-Data Providers:** `KyFromAbove` Kentucky classified LiDAR point cloud (`COPC`), 2 ft (`0.61 m`) LiDAR DEM, and Phase 2 `15 cm` orthoimagery (`country = "US"` / Kentucky).
   - **Extended Strict TOML Schema Keys (`ss*/ss*.toml`):** `[[route.bridges]]` (3D concrete/stone/timber bridges & creek culverts), `[[route.fords]]` (3D low-water creek fords & bank boulders), `[rally] objects` `camping_tent` & `picnic_chair` CrowdProps, and `[export.stage_ir]` `verge_m` / `corner_cut_m` (calibrated track-limit corridors).
@@ -132,5 +134,6 @@ ss11/                       # SS11 — Appalachian Overland (0.97 km Gravel Supe
 - **Tool:** Made with [**ACR Map Generator**](https://github.com/icq4ever/ACRMapGenerator) — [Terms of Use](https://github.com/icq4ever/ACRMapGenerator/blob/main/TERMS.md)
 - **Stage Design Licence:** [CC BY-SA 4.0](LICENSE) — see [CREDITS.md](CREDITS.md)
 - **Open Data:**
-  - **KyFromAbove (Commonwealth of Kentucky):** Phase 2 15 cm orthoimagery and classified LiDAR point cloud (COPC) & 2 ft (0.61 m) LiDAR DEM (U.S. / Kentucky public domain) — <https://kyfromabove.ky.gov/>
+  - **KyFromAbove (Commonwealth of Kentucky):** Phase 2 & Phase 3 `7.5–15 cm` orthoimagery and classified LiDAR point cloud (COPC) & 2 ft (0.61 m) LiDAR DEM (U.S. / Kentucky public domain) — <https://kyfromabove.ky.gov/>
+  - **USGS / Multi-Resolution Land Characteristics (MRLC) Consortium:** National Land Cover Database (`NLCD 2021`, U.S. Federal public domain) — <https://www.mrlc.gov/>
   - **© OpenStreetMap contributors (ODbL 1.0):** Route alignment and road network — <https://www.openstreetmap.org/copyright>

@@ -1,5 +1,21 @@
 # Changelog — 2026 Boone Forest Rally (Assetto Corsa Rally)
 
+## `v1.2.0` — White Ash CSX Railroad Tunnel, Square Left & Straight-On Creek, Detailed Civic Buildings & NLCD Land Cover (2026-12-29)
+
+### Highlights
+
+1. **`SS8 / SS10 White Ash` Tight CSX Railroad Tunnel, Square Left & Straight-On Creek to Kentucky River:**
+   - Snapped the Belle Point Road approach (`s = 5.17–5.26 km`, `~335 m` before finish) from the off-road TIGER curve directly onto `7.5 cm` KyFromAbove Phase 3 orthoimagery & `2 ft` (`0.61 m`) bare-earth LiDAR so the stage passes straight through the tight single-lane stone underpass tunnel (`length_m = 22.5`, `width_m = 3.8`, `clearance_height_m = 3.45`, `style = "stone"`) beneath the `+9.1 m` **CSX `EK Subdivision` (former L&N) railroad embankment**.
+   - Modeled the **3D overhead CSX railroad track** (`railroad_azimuth_deg = 29.2`, `railroad_span_m = 130.0`: stone ballast bed, `191` timber crossties, and twin `1.435 m` standard-gauge steel rails) directly atop the embankment crest, the crisp **Square Left** T-junction onto Belle Point Road, the taped-off southbound farm-track crossroad, **Contrary Creek** carrying straight on ESE (`115°`) from the tunnel exit, and the **Kentucky River** (`[[route.waters]]`, `221` water tiles).
+   - Authored non-overspeaking Forward (`Left 4` -> `Into`, `Square Left`, `DontCut`, `ThroughTunnel`) and Reverse (`Caution`, `Square Right`, `DontCut`, `ThroughTunnel`) WRC pacenotes, Forward & Reverse `junction_arrow`s, and a safe elevated 2-photographer media pocket framing cars exiting the tunnel into the Square Left.
+
+2. **Zero Concrete-Block Buildings, S-Tree Tower Farm Pond & Public-Domain NLCD 2021 Land Cover Across All 6 Stages (`12` Drives):**
+   - Enabled `building_style = "detailed"` (`< 10,000`-triangle 3D house filtering + `SweVar` temperate wooden/brick structures + American red-brick / buff-limestone / wood-clapboard `facades_civic.dds` procedural facades), eliminating `100%` of plain `acrmg_building` boxes and `100%` of `shape_proxy_instances` concrete blocks across all 6 stages.
+   - Enabled `[native_ground] land_cover = true` powered by U.S. public-domain **USGS / MRLC NLCD 2021** across all 6 stages, and added the hydro-flattened roadside farm pond (`[[route.waters]]`, `z = 405.35 m`) near the finish of `SS3 / SS6 S-Tree Tower`.
+   - Verified `0` `dropped_on_road_total`, `0` `shape_proxy_instances`, `0` `checks.failures`, and `0` pacenote mismatches across all `12` drives, both standalone against vanilla ACR and co-mounted alongside **2026 Southern Ohio Forest Rally `v1.2.0`** and **Poland - Gmina Mragowo**.
+
+---
+
 ## `v1.1.0` — Photo-Matched Surface Realism, Official Spectator Guide Areas (`Spec Points A–D`), Campgrounds & Animated Course Media (2026-12-28)
 
 ### Highlights

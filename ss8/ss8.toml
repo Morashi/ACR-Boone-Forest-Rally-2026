@@ -1,6 +1,6 @@
 schema = "acrmg/stage"
 version = 1
-notes = "Flowing Lee County mountain gravel stage run twice in the afternoon/evening loop (SS8 & SS10 of the 2026 Boone Forest Rally)."
+notes = "Flowing Lee County mountain gravel stage diving through the signature single-lane CSX railroad tunnel into a Square Left beside Contrary Creek & the Kentucky River (SS8 & SS10 of the 2026 Boone Forest Rally)."
 
 [stage]
 name = "White Ash"
@@ -16,7 +16,7 @@ date = 2026-07-25
 file = "boone_forest_2026.acrmg"
 line = "SS8"
 imported = 2026-12-26
-note = "Boone Forest Rally 2026 route course with KyFromAbove QL1 LiDAR elevation and point cloud."
+note = "Boone Forest Rally 2026 route course with KyFromAbove QL1 LiDAR elevation, point cloud, and Phase 3 7.5 cm orthoimagery."
 
 [route]
 roads = ["White Ash Road", "Belle Point Road"]
@@ -64,12 +64,31 @@ stream_width_m = 3.8
 stream_reach_m = 24.0
 note = "Contrary Creek railroad valley culvert"
 
+[[route.tunnels]]
+lat = 37.5627512
+lon = -83.7293002
+length_m = 22.5
+width_m = 3.8
+wall_offset_m = 0.30
+clearance_height_m = 3.45
+style = "stone"
+railroad_azimuth_deg = 29.2
+railroad_span_m = 130.0
+stream_width_m = 3.8
+stream_reach_m = 110.0
+stream_azimuth_deg = 115.0
+note = "CSX EK Subdivision single-lane stone railroad underpass tunnel with overhead train track and straight-on Contrary Creek"
+
+[[route.waters]]
+elevation_m = 193.55
+note = "Kentucky River along Belle Point Road finish straight"
+points = [[-83.7278200, 37.5618000], [-83.7267000, 37.5618000], [-83.7265000, 37.5672000], [-83.7272200, 37.5672000], [-83.7272800, 37.5656000], [-83.7273800, 37.5639000], [-83.7276500, 37.5624000], [-83.7278200, 37.5618000]]
+
 [timing]
 start = { lat = 37.5745405, lon = -83.7554405, note = "start, 0.16 km" }
 finish = { lat = 37.5653664, lon = -83.7279643, note = "finish, 5.52 km" }
 stop = { lat = 37.5667997, lon = -83.7278000, note = "stop, 5.69 km" }
 
-# Other ways to drive the stage, beside it in the game's menu (docs/stage-format.md)
 [[variants]]
 name = "reverse"
 reverse = true
@@ -114,7 +133,7 @@ rally = [
   { kind = "junction_arrow", at = [-83.7486161, 37.5646048], heading = 174.9, model = "straight", color = "yellow" },
   { kind = "junction_arrow", at = [-83.7559690, 37.5752305], heading = 150.3, model = "left", color = "orange" },
   { kind = "junction_arrow", at = [-83.7554280, 37.5745701], heading = 135.4, model = "left", color = "yellow" },
-  { kind = "distance_sign", at = [-83.7294730, 37.5628148], heading = 101.9, model = "150", color = "white" },
+  { kind = "distance_sign", at = [-83.7295150, 37.5628190], heading = 101.9, model = "150", color = "white" },
   { kind = "distance_sign", at = [-83.7299009, 37.5629183], heading = 109.1, model = "100", color = "white" },
   { kind = "distance_sign", at = [-83.7303615, 37.5631548], heading = 129.3, model = "50", color = "white" },
   { kind = "distance_sign", at = [-83.7481142, 37.5626020], heading = 170.5, model = "150", color = "white" },
@@ -126,7 +145,32 @@ rally = [
   { kind = "distance_sign", at = [-83.7536077, 37.5737980], heading = 323.5, model = "150", color = "white" },
   { kind = "distance_sign", at = [-83.7534411, 37.5733609], heading = 356.7, model = "100", color = "white" },
   { kind = "distance_sign", at = [-83.7535460, 37.5729207], heading = 6.4, model = "50", color = "white" },
+  { kind = "junction_arrow", at = [-83.7291250, 37.5626820], heading = 26.5, model = "right", color = "orange" },
+  { kind = "junction_arrow", at = [-83.7288550, 37.5629950], heading = 26.5, model = "right", color = "yellow" },
 ]
+
+[[variants.pacenotes]]
+at = [-83.7290900, 37.5627220]
+direction = "right"
+severity = "square"
+cut = "dont_cut"
+link_next = "none"
+pre = ["Caution"]
+extras = ["ThroughTunnel"]
+
+[pacenotes]
+crests = true
+
+[[pacenotes.edits]]
+at = [-83.7299387, 37.5628958]
+link_next = "into"
+
+[[pacenotes.edits]]
+at = [-83.7290900, 37.5627220]
+direction = "left"
+severity = "square"
+cut = "dont_cut"
+extras = ["ThroughTunnel"]
 
 [native_ground]
 enabled = true
@@ -134,7 +178,7 @@ grass = "lush"
 dirt = "soil"
 rock = "lichen"
 verge = "pebbles"
-land_cover = false
+land_cover = true
 
 [roadside]
 enabled = true
@@ -192,9 +236,9 @@ runs = [
   { kind = "ditch", side = "left", start = [-83.7325982, 37.5605463], end = [-83.7312142, 37.5613747] },
   { kind = "ditch", side = "left", start = [-83.7310134, 37.5614020], end = [-83.7307165, 37.5626231] },
   { kind = "ditch", side = "left", start = [-83.7307517, 37.5627275], end = [-83.7309143, 37.5631203] },
-  { kind = "ditch", side = "left", start = [-83.7304335, 37.5631710], end = [-83.7295707, 37.5627987] },
-  { kind = "ditch", side = "right", start = [-83.7298081, 37.5628583], end = [-83.7294608, 37.5627769] },
-  { kind = "ditch", side = "left", start = [-83.7288107, 37.5629320], end = [-83.7282083, 37.5640586] },
+  { kind = "ditch", side = "left", start = [-83.7304335, 37.5631710], end = [-83.7295421, 37.5627926] },
+  { kind = "ditch", side = "right", start = [-83.7298081, 37.5628583], end = [-83.7295421, 37.5627926] },
+  { kind = "ditch", side = "left", start = [-83.7289450, 37.5629120], end = [-83.7282083, 37.5640586] },
   { kind = "ditch", side = "right", start = [-83.7286088, 37.5633525], end = [-83.7282436, 37.5639922] },
   { kind = "ditch", side = "right", start = [-83.7281551, 37.5641582], end = [-83.7280165, 37.5645184] },
   { kind = "ditch", side = "left", start = [-83.7280097, 37.5645722], end = [-83.7279891, 37.5651666] },
@@ -219,6 +263,7 @@ runs = [
 enabled = true
 trees = true
 buildings = true
+building_style = "detailed"
 max_distance_m = 100.0
 far_trees_m = 240.0
 clearance_m = 0.35
@@ -270,10 +315,14 @@ name = "White Ash Road GravelHard"
 surface = "GravelHard"
 points = [[-83.7247950, 37.5746320], [-83.7249010, 37.5747910], [-83.7249550, 37.5749030], [-83.7249716, 37.5749619]]
 
-[rally]  # the rally day: signs, tape, spectators (3 · Props; docs/stage-format.md)
+[[junctions.side_roads]]
+name = "Belle Point Farm Track GravelHard"
+surface = "GravelHard"
+points = [[-83.7290860, 37.5627154], [-83.7291620, 37.5626050], [-83.7292441, 37.5625159], [-83.7293150, 37.5624150]]
+
+[rally]
 max_spectators = 300
 marshals = true
-# where they go: placed by the rules, then edited on the map; the build uses them as they are
 objects = [
   { kind = "time_control", at = [-83.7556146, 37.5747273], heading = 315.4 },
   { kind = "time_control", at = [-83.7556595, 37.5746936], heading = 315.4 },
@@ -391,9 +440,6 @@ objects = [
   { kind = "tape", line = [[-83.7304803, 37.5615959], [-83.7304558, 37.5616544], [-83.7304472, 37.5617118], [-83.7304491, 37.5617674], [-83.7304575, 37.5618211], [-83.7304700, 37.5618729]] },
   { kind = "no_public", at = [-83.7304521, 37.5616470], heading = 103.1 },
   { kind = "no_public", at = [-83.7304575, 37.5618461], heading = 78.5 },
-  { kind = "tape", line = [[-83.7289695, 37.5627145], [-83.7289095, 37.5627460], [-83.7288612, 37.5627846], [-83.7288218, 37.5628254], [-83.7287882, 37.5628672], [-83.7287576, 37.5629096]] },
-  { kind = "no_public", at = [-83.7289079, 37.5627411], heading = 138.5 },
-  { kind = "no_public", at = [-83.7287584, 37.5628992], heading = 117.2 },
   { kind = "no_public", at = [-83.7556416, 37.5747566], heading = 45.4 },
   { kind = "no_public", at = [-83.7548465, 37.5763449], heading = 80.9 },
   { kind = "no_public", at = [-83.7511497, 37.5711561], heading = 291.6 },
@@ -524,10 +570,18 @@ objects = [
   { kind = "picnic_chair", at = [-83.7279229, 37.5643354], heading = 256.2, model = "upright", color = "green" },
   { kind = "parked_car", at = [-83.7279651, 37.5644051], heading = 11.3, model = "hatchback", color = "red" },
   { kind = "parked_car", at = [-83.7281087, 37.5644306], heading = 11.3, model = "sedan", color = "white" },
+  { kind = "junction_arrow", at = [-83.7290220, 37.5627240], heading = 281.5, model = "left", color = "orange" },
+  { kind = "junction_arrow", at = [-83.7295200, 37.5627600], heading = 281.5, model = "left", color = "yellow" },
+  { kind = "tape", line = [[-83.7291480, 37.5626700], [-83.7290800, 37.5626660], [-83.7290180, 37.5627050], [-83.7289820, 37.5627650]] },
+  { kind = "plastic_barrier", at = [-83.7291220, 37.5626620], heading = 25.0 },
+  { kind = "plastic_barrier", at = [-83.7290960, 37.5626600], heading = 25.0 },
+  { kind = "no_public", at = [-83.7291440, 37.5626650], heading = 205.0 },
+  { kind = "no_public", at = [-83.7290040, 37.5627280], heading = 295.0 },
+  { kind = "tape", line = [[-83.7290550, 37.5626420], [-83.7290150, 37.5626550]], group = 106 },
+  { kind = "spectator", at = [-83.7290380, 37.5626320], heading = 312.0, group = 106 },
+  { kind = "spectator", at = [-83.7290200, 37.5626380], heading = 320.0, group = 106 },
 ]
 
-# How 8 · Install builds the mod: the road's look in the game per surface kind
-# (2 · Terrain's and 8 · Install's Road look; docs/stage-format.md)
 [install]
 art = { y = 0.56 }
 
