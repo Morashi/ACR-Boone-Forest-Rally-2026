@@ -6,7 +6,8 @@
 
 Complete **6-track / 12-drive (Forward & Reverse)** recreation of the **2026 Boone Forest Rally** across **Daniel Boone National Forest** in Jackson, Lee, and Owsley Counties, Kentucky, USA, built for **Assetto Corsa Rally**.
 
-- **In-Game Location:** `Boone Forest Rally` (`McKee, Kentucky, USA`, US flag)
+- **In-Game Location:** `Boone Forest Rally` (`McKee, Kentucky, USA`, US flag, `92% Gravel / 8% Tarmac`)
+- **Latest Release:** [`v1.1.0`](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/tag/v1.1.0) ([Changelog & Patch Notes](CHANGELOG.md))
 - **Courses:** 6 real Appalachian stages (`45.27 km` one-way / `90.54 km` total across 12 Forward & Reverse drives)
 - **Made with:** [ACR Map Generator](https://github.com/icq4ever/ACRMapGenerator) (`0.13.0`)
 - **Stage Design Licence:** [CC BY-SA 4.0](LICENSE) ([Credits & Attributions](CREDITS.md))
@@ -38,7 +39,7 @@ Complete **6-track / 12-drive (Forward & Reverse)** recreation of the **2026 Boo
 
 ## Drag-and-Drop Installation (Prebuilt Mod)
 
-Because GitHub limits individual release files to 2 GiB and the complete 6-stage UE 5.6 mod totals **3.52 GiB**, the prebuilt playable package on [**GitHub Releases (`v1.0.0`)**](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest) is provided as **three standard `.zip` archives** (no 7-Zip or split-archive tool needed — built-in Windows Explorer works directly):
+Because GitHub limits individual release files to 2 GiB and the complete 6-stage UE 5.6 mod totals **3.48 GiB**, the prebuilt playable package on [**GitHub Releases (`v1.1.0`)**](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest) is provided as **three standard `.zip` archives** (no 7-Zip or split-archive tool needed — built-in Windows Explorer works directly):
 
 1. Download all three `.zip` parts from the [**latest Release**](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest):
    - `Boone_Forest_Rally_2026_Part1_of_3.zip` *(Menu Registry + SS1/SS4 Mill Creek + SS2/SS5 Turkey Foot)*
@@ -75,8 +76,14 @@ Because GitHub limits individual release files to 2 GiB and the complete 6-stage
 - **Crisp, Non-Overspeaking WRC Co-Driver Pacenotes:**
   - All 12 Forward and Reverse drives feature concise WRC cadence (`<= 6` spoken tokens per compiled utterance including trailing `DistNN` calls, `0` geometry mismatches across 652 corners).
   - Fast/medium setup corners exiting `<= 22 m` before tight braking corners automatically link forward (`Into` / `And`), and tight-corner triggers advance into straight braking zones so hairpins, squares, and Grade 1/2 corners are never called late.
-- **Normalized Kentucky Summer Afternoon Sky & Branding:**
-  - Balanced shadow/fog skylight tuning removing blue shadow tint, paired with custom **THE BOONE Forest Rally** menu emblem (`logo.png`), car door rally plates (`plate.png`), and track-derived stage selection photography (`ss*/ss*.art.png`).
+- **True-to-Life Kentucky Road & Terrain Palettes (`v1.1.0`):**
+  - Photo-matched crushed Kentucky limestone (`elatia` on `SS2/SS5 Turkey Foot`, `SS3/SS6 S-Tree Tower`, and `SS7/SS9 Hale Ridge` ridgetop), shaded mountain-hollow stony soil (`dirt_stony` on `SS1/SS4 Mill Creek`, `SS8/SS10 White Ash`, and `SS7/SS9` Brushy Mtn hollow), graded overland pasture earth-gravel (`dirt` on `SS11 Appalachian Overland`), and Lee County tarmac/chip-seal (`alsace` & `greece` on `SS7/SS9`).
+  - Regional `[native_ground]` Appalachian soil, warm sandstone/limestone outcrops, lush hollow grass, pebble verges, and `92% Gravel / 8% Tarmac` menu surface split.
+- **Official 2026 Spectator Guide Viewing Areas (`Spec Points A–D`), Campgrounds & Course Media (`v1.1.0`):**
+  - All 4 official **2026 Boone Forest Rally Spectator Guide** viewing zones mapped with grouped crowds, safety tape, steel `crowd_barrier`s, RVs/SUVs, dome/tunnel `camping_tent`s (`SM_CampingTentA`/`B`), and folding `picnic_chair`s (`SM_PicnicChairA1`/`A2`): **Spec Point A** (*War Fork Bridge & Elsam Fork / Turkey Foot Campground* on `SS2/SS5`), **Spec Point B** (*S-Tree Tower / Whetstone Hill Rd* & *S-Tree Campground* on `SS3/SS6`), **Spec Point C** (*Hale Ridge / Todds Rd / Cressmont Rd* on `SS7/SS9`), and **Spec Point D** (*Appalachian Overland Triangle Finale & Overland Camp* on `SS11`).
+  - Active `DA_CameraAnimations` DSLR photographers, `DA_PhoneAnimations` videographers, `10–30 m` `jump_measure` crest distance boards (`SS2/SS5`, `SS3/SS6`, `SS11` in both Forward & Reverse), composite `BC_MediaVan` broadcast vans (`SM_VanCargo` + `MI_MediaVan01..03` + roof dish `SM_MediaVanAntennas`), and `100%` Forward/Reverse FIA/ARA emergency vehicle parity (`ambulance`, `medical_point`, `intervention_car`).
+- **Normalized July 25, 2026 Kentucky Summer Afternoon Sky & Branding:**
+  - Exact `2026-07-25` (`UTC-4`) solar/skylight alignment and balanced shadow/fog tuning removing blue shadow tint, paired with custom **THE BOONE Forest Rally** menu emblem (`logo.png`), car door rally plates (`plate.png`), and track-derived stage selection photography (`ss*/ss*.art.png`).
 
 ---
 
@@ -88,6 +95,7 @@ logo.png                    # Location menu emblem
 plate.png                   # Car door & hood rally plate artwork
 tile.png                    # Location selection card background
 LICENSE                     # Full CC BY-SA 4.0 legal text
+CHANGELOG.md                # Release history & v1.1.0 patch notes
 CREDITS.md                  # Tool & open-data attributions summary
 CODE_OF_CONDUCT.md          # Contributor Covenant Code of Conduct
 CONTRIBUTING.md             # Bug reporting & contribution guidelines
@@ -110,10 +118,10 @@ ss11/                       # SS11 — Appalachian Overland (0.97 km Gravel Supe
 
 ### Opening & Rebuilding From Project Source
 
-- **Players:** No build tools are needed — download and extract the three prebuilt `v1.0.0` release `.zip` archives from [GitHub Releases](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest) directly into `~mods` as described above.
+- **Players:** No build tools are needed — download and extract the three prebuilt `v1.1.0` release `.zip` archives from [GitHub Releases](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest) directly into `~mods` as described above.
 - **Stage Builders:** This project was built on [**ACR Map Generator**](https://github.com/icq4ever/ACRMapGenerator) `0.13.0` with custom Kentucky/Appalachian builder extensions enabled:
   - **Custom Open-Data Providers:** `KyFromAbove` Kentucky classified LiDAR point cloud (`COPC`), 2 ft (`0.61 m`) LiDAR DEM, and Phase 2 `15 cm` orthoimagery (`country = "US"` / Kentucky).
-  - **Extended Strict TOML Schema Keys (`ss*/ss*.toml`):** `[[route.bridges]]` (3D concrete/stone/timber bridges & creek culverts), `[[route.fords]]` (3D low-water creek fords & bank boulders), and `[export.stage_ir]` `verge_m` / `corner_cut_m` (calibrated track-limit corridors).
+  - **Extended Strict TOML Schema Keys (`ss*/ss*.toml`):** `[[route.bridges]]` (3D concrete/stone/timber bridges & creek culverts), `[[route.fords]]` (3D low-water creek fords & bank boulders), `[rally] objects` `camping_tent` & `picnic_chair` CrowdProps, and `[export.stage_ir]` `verge_m` / `corner_cut_m` (calibrated track-limit corridors).
   - Because stock upstream `ACR Map Generator 0.13.0` uses strict Pydantic validation (`extra="forbid"`), opening these `.toml` files in an unmodified stock `0.13.0` build requires either a generator build supporting those extensions or removing those extended TOML blocks first.
 
 ---
