@@ -162,7 +162,10 @@ extras = ["ThroughTunnel"]
 crests = true
 
 [[pacenotes.edits]]
-at = [-83.7299387, 37.5628958]
+at = [-83.7294750, 37.5627806]
+add = true
+pre = ["Caution"]
+extras = ["Narrows", "ThroughTunnel"]
 link_next = "into"
 
 [[pacenotes.edits]]
@@ -170,7 +173,7 @@ at = [-83.7290900, 37.5627220]
 direction = "left"
 severity = "square"
 cut = "dont_cut"
-extras = ["ThroughTunnel"]
+no_words = true
 
 [native_ground]
 enabled = true
