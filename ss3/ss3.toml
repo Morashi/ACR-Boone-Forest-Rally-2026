@@ -121,9 +121,9 @@ rally = [
   { kind = "medical_point", at = [-84.0723137, 37.3914558], heading = 218.1 },
   { kind = "medical_warning", at = [-84.0728782, 37.3907202], heading = 178.6 },
   { kind = "intervention_car", at = [-84.0822239, 37.3566750], heading = 282.4 },
-  { kind = "jump_measure", at = [-84.0874321, 37.3612437], heading = 174.1, model = "10", color = "white" },
-  { kind = "jump_measure", at = [-84.0874418, 37.3613335], heading = 174.1, model = "20", color = "white" },
-  { kind = "jump_measure", at = [-84.0874552, 37.3614593], heading = 173.9, model = "30", color = "white" },
+  { kind = "jump_measure", at = [-84.0590384, 37.4085847], heading = 179.1, model = "10", color = "white" },
+  { kind = "jump_measure", at = [-84.0590373, 37.4086753], heading = 178.4, model = "20", color = "white" },
+  { kind = "jump_measure", at = [-84.0590402, 37.4087657], heading = 178.0, model = "30", color = "white" },
 ]
 
 [native_ground]
@@ -358,9 +358,6 @@ objects = [
   { kind = "ambulance", at = [-84.0721875, 37.3915049], heading = 216.4 },
   { kind = "medical_point", at = [-84.0721596, 37.3916129], heading = 36.2 },
   { kind = "medical_warning", at = [-84.0715587, 37.3923807], heading = 26.7 },
-  { kind = "jump_measure", at = [-84.0874859, 37.3610410], heading = 354.0, model = "10", color = "white" },
-  { kind = "jump_measure", at = [-84.0874771, 37.3609517], heading = 354.9, model = "20", color = "white" },
-  { kind = "jump_measure", at = [-84.0874694, 37.3608620], heading = 355.3, model = "30", color = "white" },
   { kind = "tape", line = [[-84.0615476, 37.4226846], [-84.0616004, 37.4227185]] },
   { kind = "plastic_barrier", at = [-84.0615571, 37.4227046], heading = 217.9 },
   { kind = "plastic_barrier", at = [-84.0615738, 37.4227154], heading = 217.9 },
@@ -629,6 +626,15 @@ objects = [
   { kind = "picnic_chair", at = [-84.0849791, 37.3587295], heading = 4.1, model = "folding", color = "green" },
   { kind = "parked_car", at = [-84.0847822, 37.3588102], heading = 139.4, model = "hatchback", color = "red" },
   { kind = "parked_car", at = [-84.0849383, 37.3587655], heading = 139.3, model = "sedan", color = "white" },
+  { kind = "tape", line = [[-84.0841200, 37.3583215], [-84.0840804, 37.3583077]], group = 151 },
+  { kind = "spectator", at = [-84.0841113, 37.3583063], heading = 26.9, group = 151 },
+  { kind = "spectator", at = [-84.0840996, 37.3583038], heading = 18.2, group = 151 },
+  { kind = "tape", line = [[-84.0590127, 37.4085116], [-84.0590137, 37.4084771]], group = 152 },
+  { kind = "spectator", at = [-84.0590023, 37.4084992], heading = 264.9, group = 152 },
+  { kind = "spectator", at = [-84.0590003, 37.4084897], heading = 272.7, group = 152 },
+  { kind = "jump_measure", at = [-84.0839850, 37.3582990], heading = 291.8, model = "10", color = "white" },
+  { kind = "jump_measure", at = [-84.0839119, 37.3582748], heading = 291.6, model = "20", color = "white" },
+  { kind = "jump_measure", at = [-84.0836833, 37.3581980], heading = 292.1, model = "30", color = "white" },
 ]
 
 # How 8 · Install builds the mod: the road's look in the game per surface kind

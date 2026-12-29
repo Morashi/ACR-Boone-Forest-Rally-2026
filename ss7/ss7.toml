@@ -179,6 +179,9 @@ rally = [
   { kind = "medical_point", at = [-83.8132740, 37.5297554], heading = 45.0 },
   { kind = "medical_warning", at = [-83.8123668, 37.5303043], heading = 59.8 },
   { kind = "intervention_car", at = [-83.8132787, 37.5076805], heading = 348.2 },
+  { kind = "jump_measure", at = [-83.8406587, 37.5254419], heading = 70.8, model = "10", color = "white" },
+  { kind = "jump_measure", at = [-83.8407661, 37.5254186], heading = 73.0, model = "20", color = "white" },
+  { kind = "jump_measure", at = [-83.8408747, 37.5253962], heading = 74.0, model = "30", color = "white" },
 ]
 
 [native_ground]
@@ -845,6 +848,19 @@ objects = [
   { kind = "picnic_chair", at = [-83.8136540, 37.5062945], heading = 59.6, model = "folding", color = "white" },
   { kind = "parked_car", at = [-83.8129252, 37.5054884], heading = 122.1, model = "suv", color = "brown" },
   { kind = "parked_car", at = [-83.8133026, 37.5070896], heading = 193.5, model = "mpv", color = "white" },
+  { kind = "tape", line = [[-83.8177438, 37.5091658], [-83.8177023, 37.5091708]], group = 151 },
+  { kind = "spectator", at = [-83.8177310, 37.5091801], heading = 223.7, group = 151 },
+  { kind = "spectator", at = [-83.8177192, 37.5091790], heading = 227.5, group = 151 },
+  { kind = "crew_van", at = [-83.8176118, 37.5092260], heading = 78.8, model = "cargo", color = "white" },
+  { kind = "tape", line = [[-83.8113691, 37.5307096], [-83.8113354, 37.5307320]], group = 152 },
+  { kind = "spectator", at = [-83.8113466, 37.5307081], heading = 321.8, group = 152 },
+  { kind = "spectator", at = [-83.8113393, 37.5307162], heading = 314.3, group = 152 },
+  { kind = "tape", line = [[-83.8405819, 37.5254848], [-83.8405430, 37.5254960]], group = 153 },
+  { kind = "spectator", at = [-83.8405734, 37.5255010], heading = 154.8, group = 153 },
+  { kind = "spectator", at = [-83.8405618, 37.5255020], heading = 162.1, group = 153 },
+  { kind = "jump_measure", at = [-83.8112843, 37.5307962], heading = 228.1, model = "10", color = "white" },
+  { kind = "jump_measure", at = [-83.8111992, 37.5308556], heading = 228.1, model = "20", color = "white" },
+  { kind = "jump_measure", at = [-83.8111143, 37.5309153], heading = 227.9, model = "30", color = "white" },
 ]
 
 # How 8 · Install builds the mod: the road's look in the game per surface kind

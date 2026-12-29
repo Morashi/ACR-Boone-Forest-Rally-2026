@@ -22,9 +22,9 @@
      - **Spec Point D (`SS11 Appalachian Overland`):** Five hillside pasture & pond spectator bowls + Trophy Finale overland camping hub at `2843 Little Sturgeon Creek Rd` (`112` spectators, `13` tents, `20` chairs, `5` barriers, `17` overland vehicles/RVs).
 
 3. **Animated Trackside Photographers, `jump_measure` Crest Boards, Broadcast Media Vans & 100% Emergency Parity:**
-   - Placed `32` dedicated `1–3` person trackside media pockets (`67` active DSLR `DA_CameraAnimations` + `SM_CameraA1_Generated` photographers and `DA_PhoneAnimations` + `SM_Cellphone_Generated` videographers, each verified for `>= 1.55 m` unobstructed tree sightlines) across creek splashes, concrete bridges, stone culverts, jump landings, and hairpins.
-   - Paired media access zones with `23` composite `BC_MediaVan` broadcast vans (`SM_VanCargo` + `MI_MediaVan01..03` + roof satellite dish `SM_MediaVanAntennas` at `+2.582 m`).
-   - Added per-drive `10 m / 20 m / 30 m` `jump_measure` boards at signature jump crests on `SS2/SS5`, `SS3/SS6`, and `SS11` in **both** Forward and Reverse drives.
+   - Placed `39` dedicated `1–3` person trackside media pockets (`81` active DSLR `DA_CameraAnimations` + `SM_CameraA1_Generated` photographers and `DA_PhoneAnimations` + `SM_Cellphone_Generated` videographers, each verified for `>= 1.50 m` unobstructed tree sightlines) across the Elsam Fork low-water creek ford (`WaterSplash`), all 4 concrete creek bridges (War Fork, Big Buck Lick, Coperas Cave Branch, and Sturgeon Creek), stone culverts, jump landings, and hairpins.
+   - Paired media access zones with `26` composite `BC_MediaVan` broadcast vans (`SM_VanCargo` + `MI_MediaVan01..03` + roof satellite dish `SM_MediaVanAntennas` at `+2.582 m`).
+   - Added downhill-verified per-drive `10 m / 20 m / 30 m` `jump_measure` boards at signature jump crests on `SS2/SS5`, `SS3/SS6`, `SS7/SS9`, and `SS11` in **both** Forward and Reverse drives.
    - Enforced `100%` Forward and Reverse FIA/ARA stage control & emergency vehicle parity (`start`, `time_control`, `zone_end`, `finish_warning`, `finish`, `stop_3..1`, `stop`, `canopy_tent`, `ambulance`, `medical_point`, `intervention_car`) across all `12` drives.
 
 4. **Verification Summary (`v1.1.0`):**
