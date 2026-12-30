@@ -130,6 +130,8 @@ rally = [
   { kind = "jump_measure", at = [-84.0590373, 37.4086753], heading = 178.4, model = "20", color = "white" },
   { kind = "jump_measure", at = [-84.0590402, 37.4087657], heading = 178.0, model = "30", color = "white" },
   { kind = "race_timer", at = [-84.0809984, 37.3567320], heading = 207.2 },
+  { kind = "marshal_desk", at = [-84.0735412, 37.4275777], heading = 193.6 },
+  { kind = "fire_extinguisher", at = [-84.0735316, 37.4275766], heading = 193.6 },
 ]
 
 [native_ground]
@@ -645,11 +647,7 @@ objects = [
   { kind = "jump_measure", at = [-84.0839119, 37.3582748], heading = 291.6, model = "20", color = "white" },
   { kind = "jump_measure", at = [-84.0836833, 37.3581980], heading = 292.1, model = "30", color = "white" },
   { kind = "race_timer", at = [-84.0725304, 37.4266699], heading = 349.8 },
-  { kind = "marshal_desk", at = [-84.0810819, 37.3546053], heading = 103.7 },
-  { kind = "fire_extinguisher", at = [-84.0810806, 37.3546129], heading = 103.7 },
   { kind = "portable_light", at = [-84.0811095, 37.3545673], heading = 70.9, model = "tripod", color = "yellow" },
-  { kind = "marshal_desk", at = [-84.0735412, 37.4275777], heading = 193.6 },
-  { kind = "fire_extinguisher", at = [-84.0735316, 37.4275766], heading = 193.6 },
   { kind = "portable_light", at = [-84.0734859, 37.4275792], heading = 229.0, model = "tripod", color = "yellow" },
   { kind = "portable_light", at = [-84.0717654, 37.4265123], heading = 280.7, model = "tripod", color = "yellow" },
   { kind = "portable_light", at = [-84.0608559, 37.4181811], heading = 62.6, model = "tripod", color = "yellow" },
@@ -661,6 +659,8 @@ objects = [
   { kind = "sponsor_banner", at = [-84.0719829, 37.4264578], heading = 37.0 },
   { kind = "sponsor_banner", at = [-84.0607582, 37.4183187], heading = 174.0 },
   { kind = "sponsor_banner", at = [-84.0573570, 37.4058110], heading = 206.5 },
+  { kind = "marshal_desk", at = [-84.0810819, 37.3546053], heading = 103.7 },
+  { kind = "fire_extinguisher", at = [-84.0810806, 37.3546129], heading = 103.7 },
 ]
 
 # How 8 · Install builds the mod: the road's look in the game per surface kind

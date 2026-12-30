@@ -132,6 +132,8 @@ rally = [
   { kind = "jump_measure", at = [-83.9450829, 37.4589280], heading = 60.7, model = "20", color = "white" },
   { kind = "jump_measure", at = [-83.9451818, 37.4588841], heading = 60.6, model = "30", color = "white" },
   { kind = "race_timer", at = [-83.9310556, 37.4945191], heading = 40.0 },
+  { kind = "marshal_desk", at = [-83.9468280, 37.4576996], heading = 118.8 },
+  { kind = "fire_extinguisher", at = [-83.9468241, 37.4577067], heading = 118.8 },
 ]
 
 [pacenotes]
@@ -612,11 +614,7 @@ objects = [
   { kind = "jump_measure", at = [-83.9268147, 37.4644849], heading = 269.5, model = "20", color = "white" },
   { kind = "jump_measure", at = [-83.9267002, 37.4644859], heading = 267.3, model = "30", color = "white" },
   { kind = "race_timer", at = [-83.9457448, 37.4585096], heading = 277.9 },
-  { kind = "marshal_desk", at = [-83.9319394, 37.4956867], heading = 236.1 },
-  { kind = "fire_extinguisher", at = [-83.9319333, 37.4956808], heading = 236.1 },
   { kind = "portable_light", at = [-83.9319612, 37.4957303], heading = 193.8, model = "tripod", color = "yellow" },
-  { kind = "marshal_desk", at = [-83.9468280, 37.4576996], heading = 118.8 },
-  { kind = "fire_extinguisher", at = [-83.9468241, 37.4577067], heading = 118.8 },
   { kind = "portable_light", at = [-83.9468284, 37.4577355], heading = 143.3, model = "tripod", color = "yellow" },
   { kind = "portable_light", at = [-83.9447981, 37.4589326], heading = 278.7, model = "tripod", color = "yellow" },
   { kind = "portable_light", at = [-83.9183295, 37.4642049], heading = 3.3, model = "tripod", color = "yellow" },
@@ -628,6 +626,8 @@ objects = [
   { kind = "sponsor_banner", at = [-83.9449774, 37.4588656], heading = 28.3 },
   { kind = "sponsor_banner", at = [-83.9183487, 37.4643785], heading = 165.7 },
   { kind = "sponsor_banner", at = [-83.9177746, 37.4641841], heading = 129.1 },
+  { kind = "marshal_desk", at = [-83.9319394, 37.4956867], heading = 236.1 },
+  { kind = "fire_extinguisher", at = [-83.9319333, 37.4956808], heading = 236.1 },
 ]
 
 # How 8 · Install builds the mod: the road's look in the game per surface kind

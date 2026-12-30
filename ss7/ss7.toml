@@ -183,6 +183,8 @@ rally = [
   { kind = "jump_measure", at = [-83.8407661, 37.5254186], heading = 73.0, model = "20", color = "white" },
   { kind = "jump_measure", at = [-83.8408747, 37.5253962], heading = 74.0, model = "30", color = "white" },
   { kind = "race_timer", at = [-83.8124963, 37.5053062], heading = 149.3 },
+  { kind = "marshal_desk", at = [-83.8658085, 37.5209148], heading = 173.3 },
+  { kind = "fire_extinguisher", at = [-83.8657990, 37.5209164], heading = 173.3 },
 ]
 
 [native_ground]
@@ -865,11 +867,7 @@ objects = [
   { kind = "jump_measure", at = [-83.8111992, 37.5308556], heading = 228.1, model = "20", color = "white" },
   { kind = "jump_measure", at = [-83.8111143, 37.5309153], heading = 227.9, model = "30", color = "white" },
   { kind = "race_timer", at = [-83.8642770, 37.5207455], heading = 326.9 },
-  { kind = "marshal_desk", at = [-83.8095338, 37.5050526], heading = 21.7 },
-  { kind = "fire_extinguisher", at = [-83.8095431, 37.5050547], heading = 21.7 },
   { kind = "portable_light", at = [-83.8094991, 37.5050256], heading = 352.3, model = "tripod", color = "yellow" },
-  { kind = "marshal_desk", at = [-83.8658085, 37.5209148], heading = 173.3 },
-  { kind = "fire_extinguisher", at = [-83.8657990, 37.5209164], heading = 173.3 },
   { kind = "portable_light", at = [-83.8657591, 37.5209304], heading = 207.1, model = "tripod", color = "yellow" },
   { kind = "portable_light", at = [-83.8631479, 37.5207001], heading = 303.6, model = "tripod", color = "yellow" },
   { kind = "portable_light", at = [-83.8569630, 37.5218036], heading = 215.3, model = "tripod", color = "yellow" },
@@ -881,6 +879,8 @@ objects = [
   { kind = "sponsor_banner", at = [-83.8633489, 37.5206916], heading = 46.4 },
   { kind = "sponsor_banner", at = [-83.8571144, 37.5216653], heading = 45.5 },
   { kind = "sponsor_banner", at = [-83.8165251, 37.5235971], heading = 67.1 },
+  { kind = "marshal_desk", at = [-83.8095338, 37.5050526], heading = 21.7 },
+  { kind = "fire_extinguisher", at = [-83.8095431, 37.5050547], heading = 21.7 },
 ]
 
 # How 8 · Install builds the mod: the road's look in the game per surface kind
