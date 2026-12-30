@@ -1,5 +1,28 @@
 # Changelog — 2026 Boone Forest Rally (Assetto Corsa Rally)
 
+## `v1.4.0` — Photo-Matched CSX Concrete Box Tunnel & Creek Slab, USFS S-Tree Fire Watchtower & Landmarks, 3D Rock Ledges, Connecting Roads & True Temperate Palettes (2026-12-30)
+
+### Highlights
+
+1. **`SS8 / SS10 White Ash` Photo-Matched CSX Concrete Box Underpass, Graffiti, Wooded Embankment & Belle Point Road Low-Water Creek Slab:**
+   - Rebuilt the single-lane **CSX `EK Subdivision` railroad underpass** (`length_m = 18.8`, `width_m = 4.0`, `wall_offset_m = 0.24`, `clearance_height_m = 4.65`, `style = "concrete"`, `arch_shape = "box"`) directly from trackside reference photography and onboard footage:
+     - Added pre-bridge valley-floor tunnel carving (`_carve_tunnels_pre_bridge` + `TunnelPortalGround`) anchoring both portals and the **Square Left** onto Belle Point Road on the true `195.6–195.9 m` **Contrary Creek** floor (`0.00 m` floating embankment ramp).
+     - Modeled vertical poured-concrete bore walls, base plinth curbs, flat horizontal concrete soffit (`1:1` overhead box collider), stepped portal cornices, freestanding `0.46 x 0.46 m` square outer concrete portal frames (`portal_frame = true`), and custom `256x256` BC1 `.dds` graffiti (`TOE` overhead soffit, red `BLOCK` left bore wall, blue/cyan right bore wall, vertical `RIP` outer pier tag).
+     - Replaced bare stone spandrel walls with a lush wooded `embankment_earth = true` hillside (`4.2 m` tree-canopy keep-out framing the portal, `SM_Ivy_01/03/04` kudzu/ivy vines, `Boxthorn01/03`, `Silverbirch04`, creek-bank `Sorrel_01`/`Starwort_01`/`Willow_01`, and a dark recessed `style = "steel"` CSX deck girder under the `130 m` 3D overhead train track).
+     - Added `through_water = true` reflective shallow creek water (`M_Water`, `on_surface = true`) inside the bore, the `low_water_slab = true` horizontal poured-concrete low-water creek slab lip across Belle Point Road (`elatia` pale grey-buff crushed limestone from `5.04 km` to finish), flush reflective creek pool, and wet river-cobble bar.
+
+2. **`SS3 / SS6 S-Tree Tower` 24.5 m USFS Steel Fire Lookout Watchtower, Radio Compound, CCC Picnic Shelters & Rural Landmarks (`[[route.landmarks]]`):**
+   - Built a 3D landmark generator (`export/landmarks.py`) and placed the signature **24.5 m USFS S-Tree Fire Lookout Watchtower** (`kind = "fire_tower"` on the `442 m` S-Tree summit knob: concrete slab & piers, 4 tapered galvanized-steel lattice legs, 5 X-braced bays, 5-flight internal zig-zag stair tower, timber catwalk & safety rails, glazed 4-sided cab with `fire_tower_cab_windows.dds`, pyramidal metal roof & lightning mast) alongside the fenced **USFS Radio Tower & Equipment Compound** (`kind = "radio_compound"`).
+   - Populated **S-Tree Campground** (`SS3/SS6`), **Turkey Foot Campground** (`SS2/SS5`), and rural junctions (`SS1/SS4`, `SS2/SS5`, `SS3/SS6`) with 1930s **CCC rough-stone-pillar timber picnic shelters** (`kind = "ccc_shelter"`), **USFS vault restrooms** (`kind = "campground_restroom"`), Appalachian **timber cabins** (`kind = "cabin"`), and **pole barns** (`kind = "barn"`).
+
+3. **2-Tier 3D Stratified Rock Outcrop Ledges, Steep-Bank Grading, True Surface Splits (`81% Gravel / 19% Tarmac`) & All `66` Connecting Roads:**
+   - Added `rockface_ledges = true` (`2,956` 3D stratified sandstone/limestone outcrop ledge boulders + cascading `SM_Ivy_04` vines and `Sorrel_01`/`Starwort_01` flora across steep `>= 38°` road cuts on `SS1`, `SS2`, `SS3`, `SS7`, and `SS8`), raised `[native_ground]` slope thresholds (`dirt_slope_deg = 43°`, `rock_slope_deg = 62°`, `ROCK_SLOPE = (58, 45, 28)`), and released `lip_hold` pinching on tall (`> 2.6–3.8 m`) earth-ditch mountain cuts on `SS7/SS9`.
+   - Matched onboard video surface transitions on **`SS7 / SS9 Hale Ridge`** (`70% Tarmac / 30% Gravel`: `0.00–6.69 km` & `10.37–12.86 km` weathered grey Lee County asphalt `montecarlo`, `6.69–8.78 km` sunlit ridge limestone `elatia`, `8.78–10.37 km` shaded Brushy Mountain / Todds Rd creek-hollow gravel `dirt_stony`, plus Coperas Cave Branch bridge approach guardrails) and **`SS3 / SS6 S-Tree Tower`** (`tarmac_alsace` paved campground entrance + alternating ridge `elatia` & hollow `dirt_stony`), updating location `SurfaceTypesData` to **`81% Gravel / 19% Tarmac`**.
+   - Rendered **`66/66` connecting roads** across all 6 stages (`11` on `SS1` incl. paved two-lane `KY-290`, `6` on `SS2`, `16` on `SS3` incl. S-Tree Campground & Fire Tower loops, `21` on `SS7` incl. `9` paved `TarmacSmooth` county roads/driveways, `10` on `SS8`, `2` on `SS11`) with smooth flared junction bellmouths, and fixed NLCD Class `21` (`may_be_wood = True`) + temperate broadleaf `T_AlsaceForest1_C` forest floors (`0` `T_PineNeedles_BC`).
+   - Verified **`0` `checks.failures`**, **`0` `dropped_on_road_total`**, and **`0` pacenote mismatches** across **`670` compiled corner calls** (`1,118` rows across all `12` Forward & Reverse drives), both standalone against vanilla ACR and co-mounted alongside **2026 Southern Ohio Forest Rally `v1.3.0`** and **Poland - Gmina Mragowo**.
+
+---
+
 ## `v1.3.0` — LiDAR Road-Bed & Culvert Elevation Pass, Complete WRC Wide-to-Tight & Dual-Voice Pacenotes, and Authentic ARA Stage Setups (2026-12-29)
 
 ### Highlights

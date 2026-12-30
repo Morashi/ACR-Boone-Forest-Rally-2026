@@ -34,6 +34,14 @@ stream_width_m = 3.2
 stream_reach_m = 22.0
 note = "Mill Creek forest hollow stone culvert"
 
+[[route.landmarks]]
+lat = 37.3801090
+lon = -83.9897570
+kind = "barn"
+heading = 128.0
+scale = 0.95
+note = "KY-290 / Mill Creek Road junction farm barn"
+
 [timing]
 start = { lat = 37.3817994, lon = -83.9900286, note = "start, 0.17 km" }
 finish = { lat = 37.4154203, lon = -83.9737890, note = "finish, 5.14 km" }
@@ -96,6 +104,9 @@ dirt = "soil"
 rock = "lichen"
 verge = "pebbles"
 land_cover = true
+dirt_slope_deg = 43.0
+rock_slope_deg = 62.0
+
 [roadside]
 enabled = true
 ditches = true
@@ -104,7 +115,8 @@ guardrails = false
 parapets = false
 walls = false
 rockfaces = true
-rockface_min_slope_deg = 50.0
+rockface_min_slope_deg = 38.0
+rockface_ledges = true
 runs = [
   { kind = "ditch", side = "right", start = [-83.9900145, 37.3819421], end = [-83.9900023, 37.3820679] },
   { kind = "ditch", side = "right", start = [-83.9899852, 37.3823013], end = [-83.9902478, 37.3828954] },
@@ -157,6 +169,24 @@ grass_density = "dense"
 
 [junctions]
 from_file = true
+
+[[junctions.side_roads]]
+name = "Mill Creek South Connector GravelHard"
+surface = "GravelHard"
+width_m = 4.8
+points = [[-83.9897490, 37.3806430], [-83.9897730, 37.3805500], [-83.9898200, 37.3804610]]
+
+[[junctions.side_roads]]
+name = "KY 290 Northwest TarmacSmooth"
+surface = "TarmacSmooth"
+width_m = 6.4
+points = [[-83.9898200, 37.3804610], [-83.9899860, 37.3806670], [-83.9901500, 37.3809090], [-83.9903220, 37.3811950], [-83.9905680, 37.3816440]]
+
+[[junctions.side_roads]]
+name = "KY 290 Southeast TarmacSmooth"
+surface = "TarmacSmooth"
+width_m = 6.4
+points = [[-83.9898200, 37.3804610], [-83.9897390, 37.3803690], [-83.9896020, 37.3802290], [-83.9893294, 37.3799883], [-83.9891440, 37.3798070]]
 
 [[junctions.side_roads]]
 name = "USFS 3236 GravelHard"

@@ -22,35 +22,28 @@ note = "Boone Forest Rally 2026 route course with KyFromAbove QL1 LiDAR elevatio
 roads = ["Hale Ridge Road", "Brandenburg Road", "Brushy Mountain Road"]
 length_km = 12.35
 surface = "TarmacSmooth"
-look = "alsace"
+look = "montecarlo"
 
 [[route.surfaces]]
 surface = "GravelHard"
 look = "elatia"
-lat = 37.5216485
-lon = -83.8570402
-note = "0.95 km - sunlit Hale Ridge crushed limestone gravel"
-
-[[route.surfaces]]
-surface = "TarmacSmooth"
-look = "alsace"
-lat = 37.5267969
-lon = -83.8141393
-note = "5.95 km - Cressmont / Hale Ridge north tarmac approach to Spec Point C"
+lat = 37.5317253
+lon = -83.8101364
+note = "6.69 km - Spec Point C acute right hairpin off paved Hale Ridge / Cressmont Rd onto crushed limestone Brushy Mountain Rd"
 
 [[route.surfaces]]
 surface = "GravelHard"
 look = "dirt_stony"
-lat = 37.5317253
-lon = -83.8101364
-note = "6.69 km - Brushy Mountain / Todds Rd shaded stony hollow gravel"
+lat = 37.5194000
+lon = -83.8129000
+note = "8.85 km - shaded lower Brushy Mountain / Todds Rd stony creek-hollow gravel"
 
 [[route.surfaces]]
 surface = "TarmacSmooth"
-look = "greece"
+look = "montecarlo"
 lat = 37.5176624
 lon = -83.8230473
-note = "10.37 km - weathered grit-edged Todds Rd county chip-seal over creek bridges"
+note = "10.37 km - weathered grey Todds Rd county asphalt over Coperas Cave Branch & Sturgeon Creek bridges"
 
 [[route.bridges]]
 lat = 37.5206510
@@ -191,9 +184,12 @@ rally = [
 enabled = true
 grass = "green"
 dirt = "soil"
-rock = "warm"
+rock = "lichen"
 verge = "pebbles"
 land_cover = true
+dirt_slope_deg = 43.0
+rock_slope_deg = 62.0
+
 [roadside]
 enabled = true
 ditches = true
@@ -202,7 +198,8 @@ guardrails = false
 parapets = false
 walls = false
 rockfaces = true
-rockface_min_slope_deg = 50.0
+rockface_min_slope_deg = 38.0
+rockface_ledges = true
 runs = [
   { kind = "ditch", side = "right", start = [-83.8641569, 37.5207859], end = [-83.8636394, 37.5207434] },
   { kind = "ditch", side = "right", start = [-83.8615985, 37.5202259], end = [-83.8615008, 37.5201508] },
@@ -353,6 +350,10 @@ runs = [
   { kind = "wooden_fence", side = "right", start = [-83.8226005, 37.5173816], end = [-83.8215336, 37.5167736], offset_m = 2.50 },
   { kind = "safety_net", side = "right", start = [-83.8633230, 37.5207536], end = [-83.8631435, 37.5207718], offset_m = 2.55 },
   { kind = "safety_net", side = "right", start = [-83.8570398, 37.5216507], end = [-83.8570448, 37.5218126], offset_m = 2.55 },
+  { kind = "guardrail", side = "left", start = [-83.8207727, 37.5122033], end = [-83.8207881, 37.5120959] },
+  { kind = "guardrail", side = "right", start = [-83.8207727, 37.5122033], end = [-83.8207881, 37.5120959] },
+  { kind = "guardrail", side = "left", start = [-83.8208023, 37.5119883], end = [-83.8208154, 37.5118807] },
+  { kind = "guardrail", side = "right", start = [-83.8208023, 37.5119883], end = [-83.8208154, 37.5118807] },
 ]
 
 [road_lines]
@@ -375,8 +376,21 @@ grass_density = "dense"
 from_file = true
 
 [[junctions.side_roads]]
+name = "Hale Ridge Road West TarmacSmooth"
+surface = "TarmacSmooth"
+width_m = 5.4
+points = [[-83.8660740, 37.5208610], [-83.8664700, 37.5208590], [-83.8667300, 37.5208960], [-83.8674420, 37.5210600]]
+
+[[junctions.side_roads]]
+name = "Hale Ridge Start Track GravelHard"
+surface = "GravelHard"
+width_m = 4.0
+points = [[-83.8660740, 37.5208610], [-83.8659330, 37.5205240], [-83.8657710, 37.5203970], [-83.8655480, 37.5202720]]
+
+[[junctions.side_roads]]
 name = "Forest Road 3047 GravelHard"
 surface = "GravelHard"
+width_m = 4.6
 points = [[-83.8570503, 37.5216260], [-83.8569489, 37.5216298], [-83.8567966, 37.5216611], [-83.8566873, 37.5217883]]
 
 [[junctions.side_roads]]
@@ -396,42 +410,45 @@ points = [[-83.8440830, 37.5271060], [-83.8440622, 37.5272833], [-83.8441693, 37
 
 [[junctions.side_roads]]
 name = "service TarmacSmooth"
-surface = "GravelHard"
+surface = "TarmacSmooth"
 points = [[-83.8405420, 37.5254342], [-83.8407217, 37.5251036]]
 
 [[junctions.side_roads]]
 name = "service TarmacSmooth"
-surface = "GravelHard"
+surface = "TarmacSmooth"
 points = [[-83.8336370, 37.5247460], [-83.8337250, 37.5246650], [-83.8338408, 37.5244292]]
 
 [[junctions.side_roads]]
 name = "residential TarmacSmooth"
-surface = "GravelHard"
+surface = "TarmacSmooth"
 points = [[-83.8169837, 37.5234870], [-83.8168971, 37.5233768], [-83.8168542, 37.5233257], [-83.8166961, 37.5232133]]
 
 [[junctions.side_roads]]
 name = "Short Cut Road TarmacSmooth"
-surface = "GravelHard"
+surface = "TarmacSmooth"
+width_m = 5.0
 points = [[-83.8163930, 37.5236540], [-83.8164770, 37.5235050], [-83.8165950, 37.5233730], [-83.8166053, 37.5233391]]
 
 [[junctions.side_roads]]
 name = "service TarmacSmooth"
-surface = "GravelHard"
+surface = "TarmacSmooth"
 points = [[-83.8153915, 37.5251731], [-83.8158230, 37.5252812]]
 
 [[junctions.side_roads]]
 name = "Cressmont Road TarmacSmooth"
-surface = "GravelHard"
+surface = "TarmacSmooth"
+width_m = 5.4
 points = [[-83.8101370, 37.5318970], [-83.8101610, 37.5319510], [-83.8101718, 37.5319739], [-83.8102125, 37.5320959], [-83.8102220, 37.5321620], [-83.8102230, 37.5322410], [-83.8102215, 37.5322476]]
 
 [[junctions.side_roads]]
 name = "service TarmacSmooth"
-surface = "GravelHard"
+surface = "TarmacSmooth"
 points = [[-83.8089116, 37.5254687], [-83.8088927, 37.5253931], [-83.8086040, 37.5253452], [-83.8085451, 37.5253336]]
 
 [[junctions.side_roads]]
 name = "Short Cut Road TarmacSmooth"
-surface = "GravelHard"
+surface = "TarmacSmooth"
+width_m = 5.0
 points = [[-83.8153430, 37.5205440], [-83.8152760, 37.5205750], [-83.8151860, 37.5205890], [-83.8149060, 37.5205770], [-83.8149033, 37.5205770]]
 
 [[junctions.side_roads]]
@@ -451,7 +468,7 @@ points = [[-83.8206216, 37.5129268], [-83.8207765, 37.5128131], [-83.8209364, 37
 
 [[junctions.side_roads]]
 name = "residential TarmacSmooth"
-surface = "GravelHard"
+surface = "TarmacSmooth"
 points = [[-83.8207220, 37.5124770], [-83.8207640, 37.5125620], [-83.8208050, 37.5126010], [-83.8208360, 37.5126150], [-83.8209120, 37.5126290], [-83.8209510, 37.5126210], [-83.8210270, 37.5125870]]
 
 [[junctions.side_roads]]
@@ -466,8 +483,9 @@ points = [[-83.8210270, 37.5125870], [-83.8210054, 37.5126065]]
 
 [[junctions.side_roads]]
 name = "Todds Road TarmacSmooth"
-surface = "GravelHard"
-points = [[-83.8091891, 37.5050566], [-83.8087419, 37.5051101]]
+surface = "TarmacSmooth"
+width_m = 5.4
+points = [[-83.8091891, 37.5050566], [-83.8087419, 37.5051101], [-83.8081156, 37.5051919], [-83.8074501, 37.5052754]]
 
 [rally]  # the rally day: signs, tape, spectators (3 · Props; docs/stage-format.md)
 max_spectators = 300

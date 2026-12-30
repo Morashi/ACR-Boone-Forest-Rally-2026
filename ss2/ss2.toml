@@ -67,6 +67,35 @@ stream_width_m = 4.2
 stream_reach_m = 28.0
 note = "Big Buck Lick concrete creek bridge"
 
+[[route.landmarks]]
+lat = 37.4665200
+lon = -83.9171600
+kind = "ccc_shelter"
+heading = 28.0
+note = "Turkey Foot Campground 1930s CCC rustic stone picnic shelter"
+
+[[route.landmarks]]
+lat = 37.4667200
+lon = -83.9171200
+kind = "campground_restroom"
+heading = 28.0
+note = "Turkey Foot Campground USFS vault restroom"
+
+[[route.landmarks]]
+lat = 37.4566200
+lon = -83.9476800
+kind = "cabin"
+heading = 112.0
+note = "Turkey Foot Road start homestead house"
+
+[[route.landmarks]]
+lat = 37.4563000
+lon = -83.9477800
+kind = "barn"
+heading = 112.0
+scale = 0.95
+note = "Turkey Foot Road start homestead barn"
+
 [timing]
 start = { lat = 37.4585333, lon = -83.9457913, note = "start, 0.18 km" }
 finish = { lat = 37.4945444, lon = -83.9310208, note = "finish, 10.66 km" }
@@ -143,9 +172,12 @@ crests = true
 enabled = true
 grass = "green"
 dirt = "soil"
-rock = "warm"
+rock = "lichen"
 verge = "pebbles"
 land_cover = true
+dirt_slope_deg = 43.0
+rock_slope_deg = 62.0
+
 [roadside]
 enabled = true
 ditches = true
@@ -154,7 +186,8 @@ guardrails = false
 parapets = false
 walls = false
 rockfaces = true
-rockface_min_slope_deg = 50.0
+rockface_min_slope_deg = 38.0
+rockface_ledges = true
 runs = [
   { kind = "ditch", side = "right", start = [-83.9447587, 37.4590171], end = [-83.9443929, 37.4591962] },
   { kind = "ditch", side = "right", start = [-83.9439360, 37.4595913], end = [-83.9432307, 37.4606588] },
@@ -266,14 +299,22 @@ grass_density = "dense"
 from_file = true
 
 [[junctions.side_roads]]
+name = "Turkey Foot Road South GravelHard"
+surface = "GravelHard"
+width_m = 5.0
+points = [[-83.9471800, 37.4569510], [-83.9472450, 37.4567890], [-83.9472880, 37.4566320], [-83.9473738, 37.4562401]]
+
+[[junctions.side_roads]]
 name = "Turkey Foot Road GravelHard"
 surface = "GravelHard"
+width_m = 4.8
 points = [[-83.9180822, 37.4641134], [-83.9180258, 37.4640616], [-83.9179341, 37.4639417], [-83.9178295, 37.4638155]]
 
 [[junctions.side_roads]]
-name = "Turkey Foot GravelHard"
+name = "Turkey Foot Campground Loop GravelHard"
 surface = "GravelHard"
-points = [[-83.9175741, 37.4662242], [-83.9175521, 37.4662960], [-83.9174785, 37.4664448], [-83.9174147, 37.4665605]]
+width_m = 4.8
+points = [[-83.9175741, 37.4662242], [-83.9175521, 37.4662960], [-83.9174785, 37.4664448], [-83.9174147, 37.4665605], [-83.9173100, 37.4667400]]
 
 [[junctions.side_roads]]
 name = "track GravelHard"

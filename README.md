@@ -6,9 +6,9 @@
 
 Complete **6-track / 12-drive (Forward & Reverse)** recreation of the **2026 Boone Forest Rally** across **Daniel Boone National Forest** in Jackson, Lee, and Owsley Counties, Kentucky, USA, built for **Assetto Corsa Rally**.
 
-- **In-Game Location:** `Boone Forest Rally` (`McKee, Kentucky, USA`, US flag, `92% Gravel / 8% Tarmac`)
-- **Latest Release:** [`v1.3.0`](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/tag/v1.3.0) ([Changelog & Patch Notes](CHANGELOG.md))
-- **Courses:** 6 real Appalachian stages (`45.27 km` one-way / `90.54 km` total across 12 Forward & Reverse drives)
+- **In-Game Location:** `Boone Forest Rally` (`McKee, Kentucky, USA`, US flag, `81% Gravel / 19% Tarmac`)
+- **Latest Release:** [`v1.4.0`](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/tag/v1.4.0) ([Changelog & Patch Notes](CHANGELOG.md))
+- **Courses:** 6 real Appalachian stages (`45.26 km` one-way / `90.51 km` total across 12 Forward & Reverse drives)
 - **Made with:** [ACR Map Generator](https://github.com/icq4ever/ACRMapGenerator) (`0.13.0`)
 - **Stage Design Licence:** [CC BY-SA 4.0](LICENSE) ([Credits & Attributions](CREDITS.md))
 
@@ -18,12 +18,12 @@ Complete **6-track / 12-drive (Forward & Reverse)** recreation of the **2026 Boo
 
 | Rally Stage | Track & Variants | Length | Surface | Elevation | Signature Real-World Features |
 |---|---|---:|---|---:|---|
-| **SS1 / SS4** | **Mill Creek** (+ Reverse) | 5.00 km | Gravel | 313–421 m | Fast, technical +108 m gravel climb up USFS 448 (Mill Creek Road) in Jackson County with stone hollow culverts (Reverse runs downhill) |
-| **SS2 / SS5** | **Turkey Foot** (+ Reverse) | 10.44 km | Gravel | 265–413 m | FR 345 & FR 3044 forest gravel across Jackson & Lee Counties featuring the **War Fork** & **Big Buck Lick** 3D concrete creek bridges (`OverBridge`) and the **Elsam Fork** low-water creek ford (`WaterSplash`) |
-| **SS3 / SS6** | **S-Tree Tower** (+ Reverse) | 11.07 km | Gravel | 384–445 m | Classic Daniel Boone National Forest ridge-and-hollow gravel from S-Tree Campground past S-Tree Fire Tower & the finish-approach farm pond toward McKee with creek culverts & rural homestead fencing |
-| **SS7 / SS9** | **Hale Ridge** (+ Reverse) | 12.39 km | Mixed (70% Gravel / 30% Tarmac) | 203–376 m | Longest stage of the rally in Lee County, combining fast Appalachian county tarmac, fenced Kentucky pastures & homesteads, and concrete bridges over **Coperas Cave Branch** & **Sturgeon Creek** (`OverBridge`) |
-| **SS8 / SS10** | **White Ash** (+ Reverse) | 5.40 km | Gravel | 195–243 m | Flowing Lee County mountain gravel diving through the tight single-lane stone **CSX `EK Subdivision` railroad tunnel** (`ThroughTunnel`, 3D overhead train track) into a **Square Left** onto Belle Point Road with **Contrary Creek** carrying straight on to the **Kentucky River** |
-| **SS11** | **Appalachian Overland** (+ Reverse) | 0.97 km | Gravel | 252–265 m | Spectator Super Special finale at the Appalachian Overland Triangle in Booneville, Owsley County framed by split-rail wooden arena fencing (+ bonus Reverse variant) |
+| **SS1 / SS4** | **Mill Creek** (+ Reverse) | 5.00 km | Gravel | 313–421 m | Fast, technical +108 m gravel climb up USFS 448 (Mill Creek Road) from paved `KY-290` & junction barn in Jackson County with 3D sandstone/limestone rock ledges & stone hollow culverts |
+| **SS2 / SS5** | **Turkey Foot** (+ Reverse) | 10.44 km | Gravel | 265–413 m | FR 345 & FR 3044 forest gravel across Jackson & Lee Counties featuring **Turkey Foot Campground** (1930s CCC stone picnic pavilion & vault restroom), **War Fork** & **Big Buck Lick** 3D concrete creek bridges (`OverBridge`), and the **Elsam Fork** low-water creek ford (`WaterSplash`) |
+| **SS3 / SS6** | **S-Tree Tower** (+ Reverse) | 11.07 km | Gravel | 384–445 m | Daniel Boone National Forest ridge-and-hollow gravel from **S-Tree Campground** (CCC stone pavilion & loop roads) past the **24.5 m USFS S-Tree Fire Lookout Watchtower**, fenced radio compound & finish-approach farm pond toward McKee |
+| **SS7 / SS9** | **Hale Ridge** (+ Reverse) | 12.39 km | Mixed (70% Tarmac / 30% Gravel) | 203–376 m | Longest stage of the rally in Lee County, combining weathered grey county asphalt (`0.0–6.7 km` & `10.4–12.5 km`), sunlit ridge limestone & shaded Brushy Mountain hollow gravel, 3D rock outcrop ledges, 21 connecting crossroads, and concrete bridges over **Coperas Cave Branch** & **Sturgeon Creek** (`OverBridge`) |
+| **SS8 / SS10** | **White Ash** (+ Reverse) | 5.39 km | Gravel | 195–243 m | Flowing Lee County mountain gravel diving through the photo-matched **CSX `EK Subdivision` poured-concrete box railroad underpass** (`ThroughTunnel`, freestanding outer concrete portal frames, `TOE`/`BLOCK`/`RIP` graffiti, wooded earth embankment & through-tunnel creek water) into a **Square Left** across Belle Point Road's poured-concrete low-water slab beside **Contrary Creek** & the **Kentucky River** |
+| **SS11** | **Appalachian Overland** (+ Reverse) | 0.97 km | Gravel | 252–264 m | Spectator Super Special finale at the Appalachian Overland Triangle in Booneville, Owsley County framed by split-rail wooden arena fencing (+ bonus Reverse variant) |
 
 ### Stage Preview Gallery
 
@@ -39,7 +39,7 @@ Complete **6-track / 12-drive (Forward & Reverse)** recreation of the **2026 Boo
 
 ## Drag-and-Drop Installation (Prebuilt Mod)
 
-Because GitHub limits individual release files to 2 GiB and the complete 6-stage UE 5.6 mod totals **~3.6 GiB**, the prebuilt playable package on [**GitHub Releases (`v1.3.0`)**](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest) is provided as **three standard `.zip` archives** (no 7-Zip or split-archive tool needed — built-in Windows Explorer works directly):
+Because GitHub limits individual release files to 2 GiB and the complete 6-stage UE 5.6 mod totals **~3.7 GiB**, the prebuilt playable package on [**GitHub Releases (`v1.4.0`)**](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest) is provided as **three standard `.zip` archives** (no 7-Zip or split-archive tool needed — built-in Windows Explorer works directly):
 
 1. Download all three `.zip` parts from the [**latest Release**](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest):
    - `Boone_Forest_Rally_2026_Part1_of_3.zip` *(Menu Registry + SS1/SS4 Mill Creek + SS2/SS5 Turkey Foot)*
@@ -69,21 +69,23 @@ Because GitHub limits individual release files to 2 GiB and the complete 6-stage
 ## Key Features & Engineering Highlights
 
 - **2 ft KyFromAbove QL1 LiDAR & 15 cm Orthoimagery:** Road crowns, cambers, drainage ditches, rockfaces, 60k–155k LiDAR-derived Appalachian forest trees per stage, and 15 cm Phase 2 aerial ground bakes come directly from Kentucky's open LiDAR & orthoimagery program.
-- **Real-World Bridges, Culverts, CSX Railroad Tunnel, Creek Fords & Rural Fences:**
-  - Signature single-lane stone **CSX `EK Subdivision` railroad underpass tunnel** (`3.8 m` width, `22.5 m` bore, `ThroughTunnel`) on `SS8 / SS10 White Ash` with a **3D overhead train track** (stone ballast, timber crossties, twin `1.435 m` steel rails), **Square Left** T-junction onto Belle Point Road, and **Contrary Creek** flowing straight on from the tunnel exit to the **Kentucky River**.
+- **Real-World Bridges, Culverts, Photo-Matched CSX Concrete Box Tunnel, USFS Watchtower, 3D Rock Ledges & Connecting Roads (`v1.4.0`):**
+  - Photo-matched single-lane **CSX `EK Subdivision` poured-concrete box railroad underpass** (`18.8 m` bore, `4.65 m` clearance, `ThroughTunnel`) on `SS8 / SS10 White Ash` featuring freestanding outer square concrete portal frames, `TOE` / `BLOCK` / `RIP` graffiti `.dds` textures, a lush wooded earth embankment (`SM_Ivy_01/03/04`, `Boxthorn`, overhanging broadleaf canopy, recessed dark steel CSX deck girder & `130 m` 3D overhead train track), shallow reflective creek water through the bore, and Belle Point Road's horizontal poured-concrete **low-water creek slab** beside **Contrary Creek** & the **Kentucky River**.
+  - **24.5 m USFS S-Tree Fire Lookout Watchtower** (`SS3 / SS6 S-Tree Tower`: tapered steel lattice tower, 5-flight internal zig-zag stairs, timber catwalk, glazed lookout cab & pyramidal roof), fenced **USFS radio compound**, 1930s **CCC rough-stone-pillar timber picnic shelters**, **USFS vault restrooms**, Appalachian **timber cabins**, and **rural pole barns** (`[[route.landmarks]]`).
+  - **2-tier 3D stratified sandstone/limestone rock outcrop ledges** (`2,956` `acrmg_rockledge_*` boulders + cascading `SM_Ivy_04` vines and bank flora across steep `>= 38°` cuts), `66/66` rendered connecting side roads & campground/tower loops with smooth flared junction bellmouths, and temperate broadleaf forest-floor land cover (`T_AlsaceForest1_C`, NLCD Class `21` forest canopy preservation).
   - 4 ortho-verified 3D concrete creek bridges (`OverBridge`), 11 stone/concrete hollow culverts with flowing water channels and creek-bank boulders underneath, and the finish-approach farm pond (`M_Water`) on `SS3 / SS6 S-Tree Tower`.
   - Playable low-water creek ford (`WaterSplash`) across Elsam Fork on Turkey Foot (`SS2/SS5`).
-  - 70 authentic rural Kentucky pasture, homestead, campground, and Super Special arena fence runs (`4,978 m` of split-log `wooden_fence`, livestock `barbed_net`, and wooden-post `barbed_wire`) — with zero artificial highway guardrails in the national forest.
+  - Authentic rural Kentucky pasture, homestead, campground, and Super Special arena fence runs (split-log `wooden_fence`, livestock `barbed_net`, and wooden-post `barbed_wire`), with guardrails placed strictly at real bridge approaches (Coperas Cave Branch on `SS7/SS9`).
   - Zero plain concrete-block buildings (`0` `acrmg_building` boxes and `0` shape-proxy blocks across all 6 stages) and USGS / MRLC **NLCD 2021** `[native_ground] land_cover = true` across every stage.
 - **Crisp, Non-Overspeaking WRC Co-Driver Pacenotes (`100%` `DT_EN0` + `DT_EN1` Dual-Voice Parity):**
-  - All 12 Forward and Reverse drives feature complete sweeper/medium-bend coverage (`0` silent `> 240 m` curvy stretches), concise WRC cadence (`<= 6` spoken tokens per compiled utterance including trailing `DistNN` calls), `100%` `DT_EN0` + `DT_EN1` dual-voice audio parity (`0` silent missing-token dropouts), and `0` geometry mismatches across `684` compiled corner calls (`1,119` rows).
+  - All 12 Forward and Reverse drives feature complete sweeper/medium-bend coverage (`0` silent `> 240 m` curvy stretches), concise WRC cadence (`<= 6` spoken tokens per compiled utterance including trailing `DistNN` calls), `100%` `DT_EN0` + `DT_EN1` dual-voice audio parity (`0` silent missing-token dropouts), and `0` geometry mismatches across `670` compiled corner calls (`1,118` rows).
   - Wide/medium setup corners exiting `<= 28 m` before any strictly tighter `<= Grade 4` corner automatically link forward (`Into` / `And`), and tight-corner triggers advance into straight braking zones so hairpins, squares, and tightening sequences are never missed or called late.
 - **LiDAR Inner Road-Bed Tracking, Culvert V-Notch Bridging & Authentic ARA Stage Setups (`v1.3.0`):**
   - Inner `±2.0 m` carriageway profile tracking, symmetric & asymmetric bare-earth culvert/ravine V-notch bridging (`0` culvert V-kinks `> 0.80 m`, `0` off-bench segments), jump-preserving DEM despiking, and Huber-capped `<= 6.5%` crossfall eliminate artificial LiDAR bumps while preserving real cambers and crests.
   - Authentic ARA stage furniture across all 12 drives: digital `race_timer` start-line countdown clocks, Stop-control `marshal_desk` + `fire_extinguisher` stations under `canopy_tent`s, track-parallel `sponsor_banner`s & `portable_light` floodlight towers, branded/reflective `crowd_barrier` covers (`Subaru`, `ACR`, `Toyota`, `yellow`, `red`), orange `safety_net` spectator fencing, and animated flag/chair/umbrella spectators.
-- **True-to-Life Kentucky Road & Terrain Palettes (`v1.1.0`):**
-  - Photo-matched crushed Kentucky limestone (`elatia` on `SS2/SS5 Turkey Foot`, `SS3/SS6 S-Tree Tower`, and `SS7/SS9 Hale Ridge` ridgetop), shaded mountain-hollow stony soil (`dirt_stony` on `SS1/SS4 Mill Creek`, `SS8/SS10 White Ash`, and `SS7/SS9` Brushy Mtn hollow), graded overland pasture earth-gravel (`dirt` on `SS11 Appalachian Overland`), and Lee County tarmac/chip-seal (`alsace` & `greece` on `SS7/SS9`).
-  - Regional `[native_ground]` Appalachian soil, warm sandstone/limestone outcrops, lush hollow grass, pebble verges, and `92% Gravel / 8% Tarmac` menu surface split.
+- **True-to-Life Kentucky Road & Terrain Palettes (`v1.1.0`–`v1.4.0`):**
+  - Photo- and onboard-matched crushed Kentucky limestone (`elatia` on `SS2/SS5 Turkey Foot`, `SS3/SS6 S-Tree Tower` ridges, `SS7/SS9 Hale Ridge` ridgetop, and `SS8/SS10` Belle Point Road), shaded mountain-hollow stony soil (`dirt_stony` on `SS1/SS4 Mill Creek`, `SS3/SS6` hollows, `SS8/SS10 White Ash`, and `SS7/SS9` Brushy Mtn / Todds Rd hollow), graded overland pasture earth-gravel (`dirt` on `SS11 Appalachian Overland`), and weathered grey Lee County asphalt (`montecarlo` on `SS7/SS9` `0.0–6.7 km` & `10.4–12.5 km` and `alsace` on `SS3/SS6` S-Tree Campground entrance).
+  - Regional `[native_ground]` Appalachian soil, lichened & warm sandstone/limestone outcrops (`43°` dirt / `62°` rock slope thresholds), broadleaf forest leaf litter (`T_AlsaceForest1_C`), pebble verges, and **`81% Gravel / 19% Tarmac`** menu surface split.
 - **Official 2026 Spectator Guide Viewing Areas (`Spec Points A–D`), Campgrounds & Course Media (`v1.1.0`):**
   - All 4 official **2026 Boone Forest Rally Spectator Guide** viewing zones mapped with grouped crowds, safety tape, steel `crowd_barrier`s, RVs/SUVs, dome/tunnel `camping_tent`s (`SM_CampingTentA`/`B`), and folding `picnic_chair`s (`SM_PicnicChairA1`/`A2`): **Spec Point A** (*War Fork Bridge & Elsam Fork / Turkey Foot Campground* on `SS2/SS5`), **Spec Point B** (*S-Tree Tower / Whetstone Hill Rd* & *S-Tree Campground* on `SS3/SS6`), **Spec Point C** (*Hale Ridge / Todds Rd / Cressmont Rd* on `SS7/SS9`), and **Spec Point D** (*Appalachian Overland Triangle Finale & Overland Camp* on `SS11`).
   - Active `DA_CameraAnimations` DSLR photographers, `DA_PhoneAnimations` videographers, `10–30 m` `jump_measure` crest distance boards (`SS2/SS5`, `SS3/SS6`, `SS11` in both Forward & Reverse), composite `BC_MediaVan` broadcast vans (`SM_VanCargo` + `MI_MediaVan01..03` + roof dish `SM_MediaVanAntennas`), and `100%` Forward/Reverse FIA/ARA emergency vehicle parity (`ambulance`, `medical_point`, `intervention_car`).
@@ -100,7 +102,7 @@ logo.png                    # Location menu emblem
 plate.png                   # Car door & hood rally plate artwork
 tile.png                    # Location selection card background
 LICENSE                     # Full CC BY-SA 4.0 legal text
-CHANGELOG.md                # Release history & v1.3.0 patch notes
+CHANGELOG.md                # Release history & v1.4.0 patch notes
 CREDITS.md                  # Tool & open-data attributions summary
 CODE_OF_CONDUCT.md          # Contributor Covenant Code of Conduct
 CONTRIBUTING.md             # Bug reporting & contribution guidelines
@@ -110,8 +112,8 @@ ACCESSIBILITY.md            # Accessibility statement & barrier reporting
 ss1/                        # SS1 / SS4 — Mill Creek (5.00 km Gravel)
 ss2/                        # SS2 / SS5 — Turkey Foot (10.44 km Gravel)
 ss3/                        # SS3 / SS6 — S-Tree Tower (11.07 km Gravel)
-ss7/                        # SS7 / SS9 — Hale Ridge (12.39 km Mixed Gravel/Tarmac)
-ss8/                        # SS8 / SS10 — White Ash (5.40 km Gravel)
+ss7/                        # SS7 / SS9 — Hale Ridge (12.39 km Mixed 70% Tarmac / 30% Gravel)
+ss8/                        # SS8 / SS10 — White Ash (5.39 km Gravel)
 ss11/                       # SS11 — Appalachian Overland (0.97 km Gravel Super Special)
   ├── <stage>.toml          # Stage configuration, timing, surfaces, bridges, fords & roadside runs
   ├── <stage>.route.geojson # Route trace & timing placemarks
@@ -123,10 +125,10 @@ ss11/                       # SS11 — Appalachian Overland (0.97 km Gravel Supe
 
 ### Opening & Rebuilding From Project Source
 
-- **Players:** No build tools are needed — download and extract the three prebuilt `v1.3.0` release `.zip` archives from [GitHub Releases](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest) directly into `~mods` as described above.
+- **Players:** No build tools are needed — download and extract the three prebuilt `v1.4.0` release `.zip` archives from [GitHub Releases](https://github.com/Morashi/ACR-Boone-Forest-Rally-2026/releases/latest) directly into `~mods` as described above.
 - **Stage Builders:** This project was built on [**ACR Map Generator**](https://github.com/icq4ever/ACRMapGenerator) `0.13.0` with custom Kentucky/Appalachian builder extensions enabled:
-  - **Custom Open-Data Providers:** `KyFromAbove` Kentucky classified LiDAR point cloud (`COPC`), 2 ft (`0.61 m`) LiDAR DEM, and Phase 2 `15 cm` orthoimagery (`country = "US"` / Kentucky).
-  - **Extended Strict TOML Schema Keys (`ss*/ss*.toml`):** `[[route.bridges]]` (3D concrete/stone/timber bridges & creek culverts), `[[route.fords]]` (3D low-water creek fords & bank boulders), `[rally] objects` `camping_tent` & `picnic_chair` CrowdProps, and `[export.stage_ir]` `verge_m` / `corner_cut_m` (calibrated track-limit corridors).
+  - **Custom Open-Data Providers:** `KyFromAbove` Kentucky classified LiDAR point cloud (`COPC`), 2 ft (`0.61 m`) LiDAR DEM, and Phase 2/3 `7.5–15 cm` orthoimagery (`country = "US"` / Kentucky).
+  - **Extended Strict TOML Schema Keys (`ss*/ss*.toml`):** `[[route.bridges]]` (3D concrete/stone/timber bridges & creek culverts), `[[route.fords]]` (3D low-water creek fords & bank boulders), `[[route.tunnels]]` (`arch_shape = "box"`, `portal_frame`, `embankment_earth`, `graffiti`, `through_water`, `low_water_slab`), `[[route.landmarks]]` (`fire_tower`, `ccc_shelter`, `campground_restroom`, `radio_compound`, `cabin`, `barn`), `[roadside] rockface_ledges`, `[rally] objects` `camping_tent` & `picnic_chair` CrowdProps, and `[export.stage_ir]` `verge_m` / `corner_cut_m` (calibrated track-limit corridors).
   - Because stock upstream `ACR Map Generator 0.13.0` uses strict Pydantic validation (`extra="forbid"`), opening these `.toml` files in an unmodified stock `0.13.0` build requires either a generator build supporting those extensions or removing those extended TOML blocks first.
 
 ---

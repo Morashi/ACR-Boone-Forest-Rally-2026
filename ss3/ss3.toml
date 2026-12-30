@@ -21,8 +21,43 @@ note = "Boone Forest Rally 2026 route course with KyFromAbove QL1 LiDAR elevatio
 [route]
 roads = ["S-Tree Tower Road", "USFS 453", "FD 431"]
 length_km = 11.10
+surface = "TarmacSmooth"
+look = "alsace"
+
+[[route.surfaces]]
+lat = 37.4275395
+lon = -84.0735845
 surface = "GravelHard"
 look = "elatia"
+note = "0.06 km - S-Tree Campground entrance transition from paved county road to crushed limestone USFS gravel"
+
+[[route.surfaces]]
+lat = 37.4094930
+lon = -84.0591558
+surface = "GravelHard"
+look = "dirt_stony"
+note = "3.00 km - shaded S-Tree ridge creek-hollow stony forest gravel"
+
+[[route.surfaces]]
+lat = 37.3970959
+lon = -84.0653780
+surface = "GravelHard"
+look = "elatia"
+note = "4.83 km - sunlit S-Tree Fire Tower ridge crushed Kentucky limestone"
+
+[[route.surfaces]]
+lat = 37.3725116
+lon = -84.0915088
+surface = "GravelHard"
+look = "dirt_stony"
+note = "8.75 km - lower Sand Lick shaded hollow gravel"
+
+[[route.surfaces]]
+lat = 37.3594572
+lon = -84.0867570
+surface = "GravelHard"
+look = "elatia"
+note = "10.62 km - open McKee pasture crushed limestone finish"
 
 [[route.bridges]]
 lat = 37.4089979
@@ -53,6 +88,58 @@ length_m = 7.0
 stream_width_m = 3.5
 stream_reach_m = 24.0
 note = "McKee approach ravine stone culvert"
+
+[[route.landmarks]]
+lat = 37.3876500
+lon = -84.0739050
+kind = "fire_tower"
+heading = 15.0
+height_m = 24.5
+note = "S-Tree Fire Lookout Watchtower on its USFS concrete summit foundation pad (51 m east of SS3)"
+
+[[route.landmarks]]
+lat = 37.3871000
+lon = -84.0731800
+kind = "radio_compound"
+heading = 122.0
+note = "USFS S-Tree ridge walled radio communications compound & equipment shelter"
+
+[[route.landmarks]]
+lat = 37.3868300
+lon = -84.0729800
+kind = "cabin"
+heading = 122.0
+scale = 0.90
+note = "S-Tree ridge auxiliary USFS maintenance cabin"
+
+[[route.landmarks]]
+lat = 37.4279200
+lon = -84.0734200
+kind = "ccc_shelter"
+heading = 22.0
+note = "S-Tree Campground 1930s CCC rustic stone-pier picnic shelter"
+
+[[route.landmarks]]
+lat = 37.4280600
+lon = -84.0730400
+kind = "campground_restroom"
+heading = 22.0
+note = "S-Tree Campground USFS wooden forest vault restroom"
+
+[[route.landmarks]]
+lat = 37.4275850
+lon = -84.0748870
+kind = "cabin"
+heading = 165.0
+scale = 1.15
+note = "S-Tree Tower Road start homestead house"
+
+[[route.landmarks]]
+lat = 37.4271300
+lon = -84.0751850
+kind = "barn"
+heading = 78.0
+note = "S-Tree Tower Road start homestead barn"
 
 [[route.waters]]
 elevation_m = 405.35
@@ -138,9 +225,12 @@ rally = [
 enabled = true
 grass = "green"
 dirt = "soil"
-rock = "warm"
+rock = "lichen"
 verge = "pebbles"
 land_cover = true
+dirt_slope_deg = 43.0
+rock_slope_deg = 62.0
+
 [roadside]
 enabled = true
 ditches = true
@@ -149,7 +239,8 @@ guardrails = false
 parapets = false
 walls = false
 rockfaces = true
-rockface_min_slope_deg = 50.0
+rockface_min_slope_deg = 38.0
+rockface_ledges = true
 runs = [
   { kind = "ditch", side = "right", start = [-84.0719713, 37.4265192], end = [-84.0711505, 37.4266271] },
   { kind = "ditch", side = "right", start = [-84.0710621, 37.4266421], end = [-84.0709304, 37.4266678] },
@@ -251,6 +342,24 @@ grass_density = "dense"
 from_file = true
 
 [[junctions.side_roads]]
+name = "S-Tree Tower Road West TarmacSmooth"
+surface = "TarmacSmooth"
+width_m = 5.4
+points = [[-84.0742491, 37.4276039], [-84.0745970, 37.4274600], [-84.0752960, 37.4272570], [-84.0755970, 37.4271530]]
+
+[[junctions.side_roads]]
+name = "S-Tree Campground Loop GravelHard"
+surface = "GravelHard"
+width_m = 4.8
+points = [[-84.0738960, 37.4275770], [-84.0737027, 37.4276729], [-84.0732964, 37.4278135], [-84.0728379, 37.4279651]]
+
+[[junctions.side_roads]]
+name = "S-Tree South Hollow Track GravelHard"
+surface = "GravelHard"
+width_m = 4.0
+points = [[-84.0721000, 37.4265500], [-84.0721650, 37.4263300], [-84.0722250, 37.4260800]]
+
+[[junctions.side_roads]]
 name = "track GravelHard"
 surface = "GravelHard"
 points = [[-84.0616130, 37.4226630], [-84.0614742, 37.4228002]]
@@ -293,7 +402,14 @@ points = [[-84.0728131, 37.3909811], [-84.0729898, 37.3908505], [-84.0731725, 37
 [[junctions.side_roads]]
 name = "Lear Road GravelHard"
 surface = "GravelHard"
-points = [[-84.0743610, 37.3873550], [-84.0743508, 37.3873552], [-84.0743000, 37.3873560], [-84.0741630, 37.3873860], [-84.0739930, 37.3873910], [-84.0739147, 37.3873893]]
+width_m = 4.6
+points = [[-84.0743610, 37.3873550], [-84.0743508, 37.3873552], [-84.0743000, 37.3873560], [-84.0741630, 37.3873860], [-84.0739930, 37.3873910], [-84.0737800, 37.3873100], [-84.0735400, 37.3872300], [-84.0732500, 37.3870800], [-84.0728500, 37.3868800]]
+
+[[junctions.side_roads]]
+name = "S-Tree Fire Tower Loop GravelHard"
+surface = "GravelHard"
+width_m = 4.2
+points = [[-84.0739930, 37.3873910], [-84.0739600, 37.3875350], [-84.0738250, 37.3875650], [-84.0736700, 37.3874850], [-84.0735400, 37.3872300]]
 
 [[junctions.side_roads]]
 name = "Fd-431 GravelHard"

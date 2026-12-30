@@ -71,9 +71,12 @@ rally = [
 enabled = true
 grass = "green"
 dirt = "light"
-rock = "warm"
+rock = "lichen"
 verge = "pebbles"
 land_cover = true
+dirt_slope_deg = 43.0
+rock_slope_deg = 62.0
+
 [roadside]
 enabled = true
 ditches = true
@@ -82,7 +85,8 @@ guardrails = false
 parapets = false
 walls = false
 rockfaces = true
-rockface_min_slope_deg = 50.0
+rockface_min_slope_deg = 45.0
+rockface_ledges = true
 runs = [
   { kind = "ditch", side = "right", start = [-83.8167686, 37.4816608], end = [-83.8167425, 37.4818390] },
   { kind = "ditch", side = "left", start = [-83.8168810, 37.4816255], end = [-83.8169550, 37.4815013] },
@@ -119,6 +123,18 @@ grass_density = "dense"
 
 [junctions]
 from_file = true
+
+[[junctions.side_roads]]
+name = "Appalachian Overland Entrance Road GravelHard"
+surface = "GravelHard"
+width_m = 4.4
+points = [[-83.8164800, 37.4813600], [-83.8160500, 37.4815500], [-83.8153500, 37.4815200], [-83.8143500, 37.4813200]]
+
+[[junctions.side_roads]]
+name = "Appalachian Overland East Farm Lane GravelHard"
+surface = "GravelHard"
+width_m = 4.2
+points = [[-83.8156200, 37.4785800], [-83.8150500, 37.4791000], [-83.8147500, 37.4798500], [-83.8149200, 37.4802800]]
 
 [rally]  # the rally day: signs, tape, spectators (3 · Props; docs/stage-format.md)
 max_spectators = 300

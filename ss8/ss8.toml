@@ -24,6 +24,13 @@ length_km = 5.36
 surface = "GravelHard"
 look = "dirt_stony"
 
+[[route.surfaces]]
+lat = 37.5627260
+lon = -83.7291450
+surface = "GravelHard"
+look = "elatia"
+note = "5.04 km - Belle Point Road pale grey-buff crushed Kentucky limestone from CSX tunnel exit to Kentucky River finish"
+
 [[route.bridges]]
 lat = 37.5764477
 lon = -83.7549018
@@ -65,19 +72,25 @@ stream_reach_m = 24.0
 note = "Contrary Creek railroad valley culvert"
 
 [[route.tunnels]]
-lat = 37.5627512
-lon = -83.7293002
-length_m = 22.5
-width_m = 3.8
-wall_offset_m = 0.30
-clearance_height_m = 3.45
-style = "stone"
+lat = 37.5627550
+lon = -83.7293270
+length_m = 18.8
+width_m = 4.0
+wall_offset_m = 0.24
+clearance_height_m = 4.65
+style = "concrete"
+arch_shape = "box"
+portal_frame = true
+embankment_earth = true
+graffiti = true
+through_water = true
+low_water_slab = true
 railroad_azimuth_deg = 29.2
 railroad_span_m = 130.0
-stream_width_m = 3.8
+stream_width_m = 6.2
 stream_reach_m = 110.0
 stream_azimuth_deg = 115.0
-note = "CSX EK Subdivision single-lane stone railroad underpass tunnel with overhead train track and straight-on Contrary Creek"
+note = "CSX EK Subdivision single-lane poured-concrete box railroad underpass with outer concrete portal frames, graffiti, wooded earth embankment, through-tunnel creek water & Belle Point Road low-water concrete slab"
 
 [[route.waters]]
 elevation_m = 193.55
@@ -185,6 +198,8 @@ dirt = "soil"
 rock = "lichen"
 verge = "pebbles"
 land_cover = true
+dirt_slope_deg = 43.0
+rock_slope_deg = 62.0
 
 [roadside]
 enabled = true
@@ -194,7 +209,8 @@ guardrails = false
 parapets = false
 walls = false
 rockfaces = true
-rockface_min_slope_deg = 50.0
+rockface_min_slope_deg = 38.0
+rockface_ledges = true
 runs = [
   { kind = "ditch", side = "right", start = [-83.7553284, 37.5744467], end = [-83.7537899, 37.5725046] },
   { kind = "rockface", side = "right", start = [-83.7546730, 37.5740104], end = [-83.7544149, 37.5736736] },
@@ -284,13 +300,21 @@ grass_density = "dense"
 from_file = true
 
 [[junctions.side_roads]]
+name = "White Ash Road Northwest GravelHard"
+surface = "GravelHard"
+width_m = 4.8
+points = [[-83.7561960, 37.5754620], [-83.7566500, 37.5754940], [-83.7569470, 37.5755340], [-83.7572570, 37.5755130]]
+
+[[junctions.side_roads]]
 name = "White Ash Road GravelHard"
 surface = "GravelHard"
+width_m = 4.8
 points = [[-83.7560140, 37.5752730], [-83.7560940, 37.5754120], [-83.7561410, 37.5754460], [-83.7561960, 37.5754620], [-83.7563100, 37.5754800], [-83.7563322, 37.5754809]]
 
 [[junctions.side_roads]]
 name = "Bell Point Road TarmacSmooth"
-surface = "GravelHard"
+surface = "TarmacSmooth"
+width_m = 5.2
 points = [[-83.7489380, 37.5654650], [-83.7488080, 37.5653100], [-83.7486625, 37.5651803]]
 
 [[junctions.side_roads]]
@@ -300,7 +324,7 @@ points = [[-83.7480910, 37.5623580], [-83.7484513, 37.5621400]]
 
 [[junctions.side_roads]]
 name = "service TarmacSmooth"
-surface = "GravelHard"
+surface = "TarmacSmooth"
 points = [[-83.7395551, 37.5578013], [-83.7397339, 37.5578133], [-83.7400058, 37.5578341]]
 
 [[junctions.side_roads]]
