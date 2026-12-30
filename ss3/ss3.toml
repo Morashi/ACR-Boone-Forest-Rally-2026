@@ -141,6 +141,22 @@ kind = "barn"
 heading = 78.0
 note = "S-Tree Tower Road start homestead barn"
 
+[[route.landmarks]]
+lat = 37.3586650
+lon = -84.0834710
+kind = "cabin"
+heading = 115.0
+scale = 0.95
+note = "McKee approach homestead cabin at end of eastern gravel service driveway"
+
+[[route.landmarks]]
+lat = 37.3529160
+lon = -84.0810260
+kind = "barn"
+heading = 122.0
+scale = 0.90
+note = "Tussey Hill / S-Tree Tower Road south McKee stop-control pasture barn"
+
 [[route.waters]]
 elevation_m = 405.35
 note = "Roadside farm pond near finish of Sugar Camp / SS3"
