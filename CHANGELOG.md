@@ -1,5 +1,25 @@
 # Changelog — 2026 Boone Forest Rally (Assetto Corsa Rally)
 
+## `v1.5.0` — Custom UE 5.6 Eastern Kentucky Broadleaf Trees, 4-Tier Appalachian Cliff & Steep-Slope Overhaul, and Photo-Matched Dry Concrete White Ash Tunnel (2027-01-02)
+
+### Highlights
+
+1. **Custom Cooked UE 5.6 Eastern Kentucky Broadleaf Trees & Lush Closed Canopy (`19` Custom Species — `108` `SM_Ky*` / `636` `MI_Ky*` / `648` `T_Ky*` Stage-Scoped Packages Across All 6 Containers):**
+   - Built a binary UE 5.6 foliage cooker (`builder/tools/acr-ref/KentuckyFoliage.cs` + `Dds.cs` BC3/BC4/8-mode-BC7 codec) that materializes **`18` custom `UStaticMesh`, `106` SpeedTree/Impostor/Billboard `UMaterialInstanceConstant`, and `108` densified `PF_DXT5`/`PF_DXT1`/`PF_BC4` `UTexture2D` packages per stage** (`1,392` custom foliage packages total) for `19` Appalachian hardwood & understory species (`SM_KyWhiteOak01/02`, `SM_KyChestnutOak03`, `SM_KySugarMaple01/02/03/06`, `SM_KyTulipPoplar01/02`, `SM_KyShagbarkHickory02/06/13`, `SM_KyHickorySapling04`, `SM_KySycamore01/02`, `SM_KyDogwood01/04/06`, `SM_KySpicebush02`).
+   - Organically expands leaf & creeper coverage **`~2.2–2.8x`** via multi-lobe Euclidean distance-transform leaflet clusters, color-grades foliage diffuse, subsurface transmission, LOD2 3D impostors, and LOD3 billboard atlases to humid July Eastern Kentucky chlorophyll greens, and replaces pale white birch/Mediterranean olive bark with dark furrowed Appalachian hickory and oak bark.
+   - Paired with the new `[scenery] palette = "kentucky"` closed-canopy biome (`626,516` trees at `89%–93.1%` broadleaf share, `4.2 m` eye-level mid-story saplings, `142,459` broadleaf woodland shrubs & `SM_Hedge01/02/07/08` eliminating `100%` of desert `Boxthorn`, and `2,130,419` dense grass clumps out to `cover_band_m = 45.0 m`).
+
+2. **4-Tier Appalachian Cliff-Face & Steep-Slope Overhaul (`40,315` 3D Cliff/Ledge Pieces + `40°` 3D Box-Projected Normal-Mapped Rock Relief):**
+   - Eliminated smeared top-down planar terrain projection on steep faces (`blend_steepest_deg = 40`, `dirt_slope_deg = 32–35°`, `rock_slope_deg = 43–46°` with UE 5.6 `_L` ORM + `_N` BC5 normal-mapped relief), and added `masks["steep"]` in `process/scenery.py` so steep (`>= 26°`) LiDAR cut-banks retain dense woodland ground cover beyond `4.0 m` out to `45 m`.
+   - Upgraded `rockface_ledges = true` (`rockface_min_slope_deg = 33–38°`) from single-row boulders to a **4-tier 3D mountain cut-bank system (`2.25–10.30 m` lateral, `40,315` instances across `SS1` `1,740`, `SS2` `9,819`, `SS3` `579`, `SS7` `16,023`, and `SS8` `12,154`)** combining stratified sandstone/limestone outcrops, flush slope-tilted strata slabs (`SM_GreLouRockOutcrops1/2`), mossy cushions & stumps (`SM_MossyMoundsTkwwacofa`, `SM_MossyStumpTi3mdirda`), exposed hanging root mats (`SM_GreRootsClusterA/B/C/E`), cascading `6.9 m` vine curtains (`SM_Ivy_01/03/04`), and non-Nanite shelf/rim shrubs & herbs (`SM_Hedge07`, `SM_Willow_03a/04a`, `SM_WildGrass02`, `SM_Starwort_01`, `SM_Sorrel_01`) with `cKDTree` connecting-road clearance.
+
+3. **Photo-Matched Dry Concrete `SS8 / SS10 White Ash` CSX Box Tunnel Overhaul:**
+   - Removed the interior `M_Water` mirror surface from the tunnel bore (`through_water = false`, matching the dry/damp gravel tunnel roadbed in trackside reference photography while preserving the `8` off-road Belle Point Road poured-concrete `low_water_slab` tiles & `3` `slab_pool` Contrary Creek water tiles).
+   - Removed floating `acr_strip` wallpaper panels (`graffiti = false`), eliminated protruding highway-guardrail steel (`acrmg_rail_girder_steel`) and cobble-masonry (`acrmg_tunnel_overburden_rock`) blocks over the portals, de-overlapped plinth/soffit/cornice/pier joints to prevent coplanar z-fighting, upgraded `objects:concrete` to normal-mapped + ORM-relieved UE 5.6 damp mossy concrete (`T_DampMoldyConcreteUgfldhalw_B/_L/_N` at `2.4 m` `BoxTangents` repeat), and framed the wooded embankment with lush green hedges, Sugar Maples, willows, and vines.
+   - Verified **`0` `checks.failures`**, **`0` `dropped_on_road_total`**, **`0` `not_solid_not_drawn`**, and **`0` pacenote mismatches** across **`810` compiled WRC corner calls** (`1,174` rows across all `12` Forward & Reverse drives), both standalone against vanilla ACR and co-mounted alongside **2026 Southern Ohio Forest Rally** and **Poland - Gmina Mragowo**.
+
+---
+
 ## `v1.4.2` — Full Forest-Sweeper & S-Bend Counter-Corner Rescue, Immediate Tight-Transition Linking & Vanilla HUD/Structure Hygiene (2027-01-01)
 
 ### Highlights

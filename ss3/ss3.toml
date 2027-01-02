@@ -244,8 +244,8 @@ dirt = "soil"
 rock = "lichen"
 verge = "pebbles"
 land_cover = true
-dirt_slope_deg = 43.0
-rock_slope_deg = 62.0
+dirt_slope_deg = 32.0
+rock_slope_deg = 43.0
 
 [roadside]
 enabled = true
@@ -255,7 +255,7 @@ guardrails = false
 parapets = false
 walls = false
 rockfaces = true
-rockface_min_slope_deg = 38.0
+rockface_min_slope_deg = 33.0
 rockface_ledges = true
 runs = [
   { kind = "ditch", side = "right", start = [-84.0719713, 37.4265192], end = [-84.0711505, 37.4266271] },
@@ -349,9 +349,9 @@ building_style = "detailed"
 max_distance_m = 100.0
 far_trees_m = 240.0
 clearance_m = 0.35
-palette = "temperate"
+palette = "kentucky"
 ground_cover = true
-cover_band_m = 35.0
+cover_band_m = 45.0
 grass_density = "dense"
 
 [junctions]

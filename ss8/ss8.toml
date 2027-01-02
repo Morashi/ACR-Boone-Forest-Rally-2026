@@ -82,15 +82,15 @@ style = "concrete"
 arch_shape = "box"
 portal_frame = true
 embankment_earth = true
-graffiti = true
-through_water = true
+graffiti = false
+through_water = false
 low_water_slab = true
 railroad_azimuth_deg = 29.2
 railroad_span_m = 130.0
 stream_width_m = 6.2
 stream_reach_m = 110.0
 stream_azimuth_deg = 115.0
-note = "CSX EK Subdivision single-lane poured-concrete box railroad underpass with outer concrete portal frames, graffiti, wooded earth embankment, through-tunnel creek water & Belle Point Road low-water concrete slab"
+note = "CSX EK Subdivision single-lane weathered poured-concrete box railroad underpass with outer concrete portal frames, dry gravel bore floor, wooded earth embankment & Belle Point Road low-water concrete slab beside Contrary Creek"
 
 [[route.waters]]
 elevation_m = 193.55
@@ -198,8 +198,8 @@ dirt = "soil"
 rock = "lichen"
 verge = "pebbles"
 land_cover = true
-dirt_slope_deg = 43.0
-rock_slope_deg = 62.0
+dirt_slope_deg = 32.0
+rock_slope_deg = 43.0
 
 [roadside]
 enabled = true
@@ -209,7 +209,7 @@ guardrails = false
 parapets = false
 walls = false
 rockfaces = true
-rockface_min_slope_deg = 38.0
+rockface_min_slope_deg = 33.0
 rockface_ledges = true
 runs = [
   { kind = "ditch", side = "right", start = [-83.7553284, 37.5744467], end = [-83.7537899, 37.5725046] },
@@ -291,9 +291,9 @@ building_style = "detailed"
 max_distance_m = 100.0
 far_trees_m = 240.0
 clearance_m = 0.35
-palette = "temperate"
+palette = "kentucky"
 ground_cover = true
-cover_band_m = 35.0
+cover_band_m = 45.0
 grass_density = "dense"
 
 [junctions]
