@@ -181,7 +181,7 @@ crests = true
 at = [-83.7294750, 37.5627806]
 add = true
 pre = ["Caution"]
-extras = ["ThroughTunnel"]
+extras = ["GoStraight", "ThroughTunnel"]
 link_next = "into"
 
 [[pacenotes.edits]]

@@ -1,5 +1,20 @@
 # Changelog — 2026 Boone Forest Rally (Assetto Corsa Rally)
 
+## `v1.4.1` — Complete WRC Co-Driver Pacenote Coverage & 100% HUD `MainTex` Card Fix Across All 12 Drives (2026-12-30)
+
+### Highlights
+
+1. **Restored `+104` Omitted & Multi-Apex Merged Corner Calls Across All 6 Stages (`12` Forward & Reverse Drives, `670` -> `774` Corner Calls / `1,181` Rows):**
+   - **Compound Lead-In & Lead-Out Corner Preservation (`_split_compound_run`):** Eliminated silent discarding of real `>= 10.5°` (`R <= 330 m`) Grade 5 / Grade 6 entry and exit bends attached to tighter Grade 1–4 / Hairpin corners so long setup and exit sweeps (such as `SS2` `2170–2330 m` & `6310–6418 m` and `SS8` `130–210 m` & `5178–5264 m` Reverse) are called distinctly instead of turning into `Dist80..Dist200` straight calls, while preserving continuous progressive `TightenN` (`R: 105 -> 20 m`) and `Long Opens` (`R: 25 -> 90 m`) evolutions.
+   - **Dual-Scale (`8.0 m` & `3.5 m` Sigma) Multi-Apex Relief Splitting:** Added `3.5 m`-sigma tight-curvature valley detection (`rt_m >= 102 m`, `rt_m / rt_hi >= 1.30`) and near-straight-only (`R > 360 m`, `<= 4°`) valley trimming so 2- and 3-apex forest corners separated by `20–40 m` straighter reliefs (across `SS1/SS4`, `SS2/SS5`, `SS3/SS6`, and `SS7/SS9`) split into individual corner calls without hiding tighter second or third apexes or deleting intermediate sweepers.
+   - **Pre-Braking Setup Bends, Post-Hairpin Corners & Distinct Grade 5 S-Bends (`find_corners` & `join_kinks`):** Tightened micro-wiggle and hairpin-skirt filters so real `9°–15°` `Grade 4 / 5 / 6` pre-braking setup bends (`SS8/SS10` before `Right 3` and `RightHP`), post-hairpin corners (`SS11` Forward & Reverse `R = 79 m` bends), and `10°–13°` `R = 95–155 m` `Grade 5` S-bends (`SS3/SS6` and `SS8/SS10`) are called individually rather than dropped or collapsed into generic `KinksStarting` tokens.
+
+2. **`100%` Primary HUD `MainTex` Icon Coverage & `16 m` Standalone Note Spans (`0` Blank HUD Cards):**
+   - Audited `/Game/Data/Pacenote/Config/DT_PacenoteTokens_EA` (`63` primary `MainTex` tokens) and paired standalone non-corner hazard/vertical rows (`Dip`, `BigDip`, `OverBridge`, `ThroughTunnel`, `Narrows`, `KeepLeft`, `KeepRight`) with `GoStraight` / `GoLeft` / `GoRight` primary directional HUD icons, widened auto standalone WRC note spans to `16 m`, and deduplicated automatic `ThroughTunnel` / `OverBridge` notes within `55 m` of manual structure edits.
+   - Verified **`0` pacenote geometry mismatches**, **`0` rows without a `MainTex` HUD icon**, **`0` phrases exceeding `6` spoken tokens**, **`100%` `DT_EN0` + `DT_EN1` dual-voice audio coverage**, **`0` `checks.failures`**, and **`0` `dropped_on_road_total`** across all `6` stages / `12` Forward & Reverse drives (`774` compiled corner calls across `1,181` rows).
+
+---
+
 ## `v1.4.0` — Photo-Matched CSX Concrete Box Tunnel & Creek Slab, USFS S-Tree Fire Watchtower & Landmarks, 3D Rock Ledges, Connecting Roads & True Temperate Palettes (2026-12-30)
 
 ### Highlights
