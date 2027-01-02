@@ -1,5 +1,22 @@
 # Changelog — 2026 Boone Forest Rally (Assetto Corsa Rally)
 
+## `v1.4.2` — Full Forest-Sweeper & S-Bend Counter-Corner Rescue, Immediate Tight-Transition Linking & Vanilla HUD/Structure Hygiene (2027-01-01)
+
+### Highlights
+
+1. **Restored `+36` Additional Sweeping Forest Arcs & S-Bend Counter-Corners (`810` Compiled Corner Calls Across `1,174` Rows, `+140` Over `v1.4.0`):**
+   - **3-Way Relief-Sweeper Valley Splitting (`_split_compound_run`):** When two tighter `R <= 118 m` outer bends flank an `80–130 m`, `16°–19°` (`R = 215–280 m`) intermediate sweeper (`SS2/SS5` `3780–3906 m` / `6547–6673 m` and `SS7/SS9` `7198–7315 m` / `5087–5204 m`), multi-apex valley splitting now splits 3-way instead of bisecting the sweeper into `< 10°` halves discarded into `Dist80..Dist100` straights.
+   - **Long Sweeping Forest-Arc Rescue (`find_corners`):** Rescues `11.5°–20.1°` (`R = 240–380 m` peak) forest sweepers across straighter middle shelves (`R > 1,050 m` or `< 2.2°` `R > 520 m` ripples) across `SS1/SS4`, `SS2/SS5`, `SS3/SS6`, `SS7/SS9`, and `SS8/SS10` so `120–300 m` curved stretches are called as `Grade 6` / `Flat` bends rather than `Dist150..Dist300` straights.
+   - **Exact `10 m`-Chord `CenterSpline` S-Bend Counter-Corner Preservation:** Preserves `< 26 m` counter-direction `Grade 5` S-bend corners (`SS3` `10548 m` `Left5 DontCut` & `SS3` Reverse `499 m` `Right5 DontCut`) using an exact `10 m`-gate `R_16 < 250 m`, `>= 8.1°` check aligned 1:1 with `Pacenotes.cs` `CheckRows`.
+
+2. **Immediate Post-Tighten Linking, Authentic Vanilla ACR Detail HUD Rows & Strict `OverBridge` Structure Hygiene:**
+   - **Immediate `<= 16 m` Very-Tight Linking (`SS8 / SS10 White Ash`):** Compacts redundant `Caution` when `HeavyBrake` + `Tighten1/2` are present and links immediate `4.0 m` transitions out of tightening corners (`HeavyBrake Left4 Tighten2 -> Into Right2` Forward and `HeavyBrake Left3 Tighten1 -> Into Right2` Reverse) within `<= 6` spoken tokens.
+   - **Vanilla ACR Detail-Badge Hygiene & `SS8` CSX Tunnel `Caution` Restoration:** Removed artificial spoken `GoStraight` / `GoLeft` / `GoRight` filler from standalone non-junction notes (matching vanilla ACR `DA_PacenoteUIConfig` `EmptyTexture` + `DetailHighTex` / `DetailLowTex` rendering across all 58 stock tables) and restored `Caution ThroughTunnel -> Into LeftSquare DontCut` (`16 m` span, `<= 6` spoken tokens incl. trailing `Dist50`) on `SS8` White Ash's CSX concrete box underpass.
+   - **Strict `kind == "bridge"` `OverBridge` Filtering:** Restricted `OverBridge` emission strictly to real 3D `kind = "bridge"` structures (`2` bridges on `SS2/SS5` and `2` bridges on `SS7/SS9`), eliminating the phantom 3rd `OverBridge` call on smoothed bare-earth DEM notches (`SS7/SS9` `12.32 km` Forward / `68 m` Reverse).
+   - Verified **`0` pacenote geometry mismatches**, **`0` phrases exceeding `6` spoken tokens**, **`100%` `DT_EN0` + `DT_EN1` dual-voice audio coverage** (`65` spoken tokens, `0` missing), **`0` `checks.failures`**, and **`0` `dropped_on_road_total`** across all `6` stages / `12` Forward & Reverse drives.
+
+---
+
 ## `v1.4.1` — Complete WRC Co-Driver Pacenote Coverage & 100% HUD `MainTex` Card Fix Across All 12 Drives (2026-12-30)
 
 ### Highlights
